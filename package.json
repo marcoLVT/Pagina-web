@@ -1,0 +1,22 @@
+{
+  "name": "javascript",
+  "version": "1.0.0",
+  "description": "\"# Proyecto-Web-Cori\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcoLVT/Proyecto-Web-Cori.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/marcoLVT/Proyecto-Web-Cori/issues"
+  },
+  "homepage": "https://github.com/marcoLVT/Proyecto-Web-Cori#readme",
+  "dependencies": {
+    "gojs": "^3.0.26"
+  }
+}

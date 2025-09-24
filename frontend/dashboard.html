@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Jordan Alex</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    body {
+      background: #fbeee6;
+      font-family: 'Poppins', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .dashboard-container {
+      display: flex;
+      max-width: 1100px;
+      margin: 2.5rem auto;
+      gap: 2.5rem;
+      align-items: flex-start;
+    }
+    .dashboard-profile {
+      background: #fff;
+      border-radius: 12px;
+      padding: 2rem 1.5rem;
+      width: 270px;
+      box-shadow: 0 2px 16px 0 rgba(0,0,0,0.06);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .dashboard-profile img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: #f4f4f4;
+      margin-bottom: 1rem;
+      object-fit: cover;
+      border: 2px solid #e0e0e0;
+    }
+    .dashboard-profile .username {
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin-bottom: 0.2rem;
+    }
+    .dashboard-profile .fullname {
+      color: #444;
+      font-size: 1rem;
+      margin-bottom: 1.2rem;
+    }
+    .dashboard-profile .edit-btn {
+      background: none;
+      border: 2px solid #7c3aed;
+      color: #7c3aed;
+      border-radius: 6px;
+      padding: 0.5rem 1.2rem;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-bottom: 1.2rem;
+      transition: background 0.2s, color 0.2s;
+    }
+    .dashboard-profile .edit-btn:hover {
+      background: #7c3aed;
+      color: #fff;
+    }
+    .dashboard-profile .profile-meta {
+      color: #666;
+      font-size: 0.95rem;
+      margin-bottom: 0.2rem;
+      text-align: center;
+    }
+    .dashboard-main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    .dashboard-section {
+      background: #fff;
+      border-radius: 12px;
+      padding: 1.5rem 2rem;
+      box-shadow: 0 2px 16px 0 rgba(0,0,0,0.06);
+      margin-bottom: 0.5rem;
+    }
+    .dashboard-section-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 1.2rem;
+      color: #222;
+    }
+    .dashboard-service-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #fcf6f0;
+      border-radius: 8px;
+      padding: 1.2rem 1.5rem;
+      margin-bottom: 1.2rem;
+    }
+    .dashboard-service-card .service-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+    .dashboard-service-card .service-title {
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: #222;
+    }
+    .dashboard-service-card .service-desc {
+      color: #666;
+      font-size: 0.98rem;
+    }
+    .dashboard-service-card .service-btn {
+      background: none;
+      border: 2px solid #7c3aed;
+      color: #7c3aed;
+      border-radius: 6px;
+      padding: 0.5rem 1.2rem;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    .dashboard-service-card .service-btn:hover {
+      background: #7c3aed;
+      color: #fff;
+    }
+    .dashboard-courses-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+    .dashboard-course-card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 1px 6px 0 rgba(0,0,0,0.04);
+      padding: 1.2rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid #f2e6d8;
+    }
+    .dashboard-course-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+    .dashboard-course-label {
+      font-size: 0.9rem;
+      color: #888;
+      margin-bottom: 0.2rem;
+    }
+    .dashboard-course-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #222;
+    }
+    .dashboard-course-progress {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+    .dashboard-course-progress .progress-text {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #222;
+      min-width: 36px;
+      text-align: right;
+    }
+    .dashboard-progress-bar {
+      width: 90px;
+      height: 8px;
+      background: #f2e6d8;
+      border-radius: 6px;
+      overflow: hidden;
+      position: relative;
+      margin-right: 0.5rem;
+    }
+    .dashboard-progress-bar-inner {
+      height: 100%;
+      border-radius: 6px;
+      background: #222;
+      transition: width 0.3s;
+    }
+    .dashboard-progress-bar-inner.yellow {
+      background: #ffd600;
+    }
+    .dashboard-course-arrow {
+      font-size: 1.3rem;
+      color: #888;
+      margin-left: 1rem;
+    }
+    .dashboard-badges-row {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+    .dashboard-badge-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 16px 0 rgba(0,0,0,0.06);
+      width: 240px;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1rem 1.2rem 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .badge-img {
+      width: 70px;
+      height: 70px;
+      margin-bottom: 1.2rem;
+    }
+    .badge-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #222;
+      text-align: center;
+      margin-bottom: 1.2rem;
+    }
+    .badge-date {
+      color: #888;
+      font-size: 1rem;
+    }
+    @media (max-width: 900px) {
+      .dashboard-container {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 0 1rem;
+      }
+      .dashboard-profile {
+        width: 100%;
+        margin-bottom: 1.5rem;
+      }
+      .dashboard-main {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Perfil -->
+    <aside class="dashboard-profile">
+      <img src="https://cdn-icons-png.flaticon.com/512/69/69524.png" alt="Avatar">
+      <div class="username">@script2677171714</div>
+      <div class="fullname">Samuel Ticona</div>
+      <button class="edit-btn">Edit Profile</button>
+      <div class="profile-meta">Last active over 1 year ago</div>
+      <div class="profile-meta">Joined Oct 24, 2023</div>
+    </aside>
+
+    <!-- Main -->
+    <main class="dashboard-main">
+      <!-- Servicios -->
+<section class="dashboard-section">
+  <div class="dashboard-section-title">Services</div>
+
+  <!-- Opción 1: Peer Support -->
+  <div class="dashboard-service-card">
+    <div class="service-info">
+      <div class="service-title">Peer support</div>
+      <div class="service-desc">Join the Codecademy Community to start connecting with peers!</div>
+    </div>
+    <button class="service-btn">Join community</button>
+  </div>
+
+  <!-- Opción 2: Crear Roadmap -->
+  <div class="dashboard-service-card">
+    <div class="service-info">
+      <div class="service-title">Create Roadmap</div>
+      <div class="service-desc">Plan and organize your own learning roadmap to achieve your goals.</div>
+    </div>
+    <button class="service-btn">New roadmap</button>
+  </div>
+</section>
+
+
+      <!-- Últimos cursos -->
+      <section class="dashboard-section">
+        <div class="dashboard-section-title">Latest Courses</div>
+        <div class="dashboard-courses-list">
+          <div class="dashboard-course-card">
+            <div class="dashboard-course-info">
+              <div class="dashboard-course-label">Course</div>
+              <div class="dashboard-course-title">Learn Python 3</div>
+            </div>
+            <div class="dashboard-course-progress">
+              <span class="progress-text">0%</span>
+              <div class="dashboard-progress-bar">
+                <div class="dashboard-progress-bar-inner" style="width:0%"></div>
+              </div>
+              <span class="dashboard-course-arrow">&gt;</span>
+            </div>
+          </div>
+
+          <div class="dashboard-course-card">
+            <div class="dashboard-course-info">
+              <div class="dashboard-course-label">Course</div>
+              <div class="dashboard-course-title">Learn CSS</div>
+            </div>
+            <div class="dashboard-course-progress">
+              <span class="progress-text">39%</span>
+              <div class="dashboard-progress-bar">
+                <div class="dashboard-progress-bar-inner yellow" style="width:39%"></div>
+              </div>
+              <span class="dashboard-course-arrow">&gt;</span>
+            </div>
+          </div>
+
+          <div class="dashboard-course-card">
+            <div class="dashboard-course-info">
+              <div class="dashboard-course-label">Course</div>
+              <div class="dashboard-course-title">Learn Git &amp; GitHub</div>
+            </div>
+            <div class="dashboard-course-progress">
+              <span class="progress-text">2%</span>
+              <div class="dashboard-progress-bar">
+                <div class="dashboard-progress-bar-inner" style="width:2%"></div>
+              </div>
+              <span class="dashboard-course-arrow">&gt;</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <a href="#" style="color:#7c3aed; text-decoration:underline; font-weight:500;">Upgrade to Pro</a> to begin earning certificates
+        </div>
+      </section>
+
+      <!-- Streaks -->
+      <section class="dashboard-section" style="background: #fbeee6;">
+        <div class="dashboard-section-title" style="color:#222;">Streaks</div>
+        <div>
+          <a href="#" style="color:#7c3aed; text-decoration:underline; font-weight:500;">Set up your weekly targets</a> to start earning streaks
+        </div>
+      </section>
+
+      <!-- Latest Badges -->
+      <section class="dashboard-section" style="background: #fbeee6;">
+        <div class="dashboard-section-title" style="color:#222;">Latest Badges (2)</div>
+        <div class="dashboard-badges-row">
+          <div class="dashboard-badge-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png" alt="Badge" class="badge-img">
+            <div class="badge-title">Course Completed: <br>Learn HTML</div>
+            <div class="badge-date">Nov 7, 2023</div>
+          </div>
+          <div class="dashboard-badge-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png" alt="Badge" class="badge-img">
+            <div class="badge-title">Module Completed: <br>Semantic HTML</div>
+            <div class="badge-date">Nov 7, 2023</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

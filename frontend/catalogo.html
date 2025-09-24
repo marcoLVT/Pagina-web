@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Roadmaps</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    body {
+      background: #0d1025;
+      color: #fff;
+      font-family: 'Poppins', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .catalog-hero {
+      background: #151933;
+      padding: 3rem 1rem 2rem 1rem;
+      text-align: center;
+      border-bottom: 1px solid #23263a;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .catalog-hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .catalog-hero p {
+      color: #bfc4d6;
+      font-size: 1.15rem;
+      margin-bottom: 2rem;
+    }
+    .catalog-quick-questions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+    .catalog-quick-questions button {
+      background: #23263a;
+      color: #fff;
+      border: 1px solid #2e314a;
+      border-radius: 6px;
+      padding: 0.5rem 1.2rem;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.2s, border 0.2s;
+    }
+    .catalog-quick-questions button:hover {
+      background: #23263a;
+      border-color: #ffd600;
+      color: #ffd600;
+    }
+    .catalog-search-bar {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1.2rem;
+    }
+    .catalog-search-bar input {
+      width: 420px;
+      max-width: 90vw;
+      padding: 0.8rem 1rem;
+      border-radius: 6px 0 0 6px;
+      border: none;
+      font-size: 1rem;
+      outline: none;
+    }
+    .catalog-search-bar button {
+      padding: 0.8rem 1.2rem;
+      border-radius: 0 6px 6px 0;
+      border: none;
+      background: #ffd600;
+      color: #222;
+      font-weight: 700;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .catalog-search-bar button:hover {
+      background: #ffe066;
+    }
+    .catalog-hero .catalog-quiz-link {
+      display: block;
+      margin-top: 1.2rem;
+      color: #ffd600;
+      font-weight: 500;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+    .catalog-hero .catalog-quiz-link:hover {
+      text-decoration: underline;
+    }
+    .catalog-main {
+      background: #151933;
+      color: #fff;
+      min-height: 100vh;
+      padding: 2.5rem 0 3rem 0;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .catalog-main-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      gap: 2.5rem;
+      flex-direction: row;
+    }
+    .catalog-sidebar {
+      min-width: 180px;
+      max-width: 220px;
+      color: #fff;
+    }
+    .catalog-sidebar h3,
+    .catalog-sidebar li {
+      color: #fff;
+    }
+    .catalog-content {
+      flex: 1;
+    }
+    .catalog-content h2 {
+      color: #fff;
+    }
+    .catalog-card {
+      background: #23263a;
+      color: #fff;
+      border-radius: 14px;
+      box-shadow: 0 2px 16px 0 rgba(0,0,0,0.06);
+      width: 260px;
+      min-height: 160px;
+      padding: 1.5rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+    }
+    .catalog-card .catalog-card-label {
+      font-size: 1.1rem;
+      color: #bfc4d6;
+      margin-bottom: 0.5rem;
+    }
+    .catalog-card .catalog-card-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 0.5rem;
+    }
+    .catalog-card .catalog-card-badge {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background: #ffd600;
+      color: #222;
+      font-size: 0.9em;
+      border-radius: 6px;
+      padding: 0.1em 0.7em;
+      font-weight: 700;
+    }
+    .catalog-card.sql { border-bottom: 8px solid #ffb300; }
+    .catalog-card.cyber { border-bottom: 8px solid #e17cff; }
+    .catalog-card.data { border-bottom: 8px solid #00c853; }
+    .catalog-card .catalog-card-bg {
+      position: absolute;
+      left: 0; right: 0; top: 0; bottom: 0;
+      opacity: 0.08;
+      background: url('https://www.transparenttextures.com/patterns/cubes.png');
+      pointer-events: none;
+    }
+    .catalog-nav-arrows {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+      justify-content: flex-end;
+    }
+    .catalog-nav-arrows button {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      width: 36px;
+      height: 36px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      color: #222;
+      transition: background 0.2s;
+    }
+    .catalog-nav-arrows button:hover {
+      background: #ffd600;
+      color: #222;
+    }
+    .catalog-trending-row {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    @media (max-width: 900px) {
+      .catalog-main-inner {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 0 1rem;
+      }
+      .catalog-sidebar {
+        max-width: 100%;
+      }
+      .catalog-trending-row {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .catalog-card {
+        width: 100%;
+        min-width: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 🔹 HERO -->
+  <div class="catalog-hero">
+    <h1>Explore the catalog</h1>
+    <p>Start a conversation and find learning to match your goals.</p>
+
+    <!-- Quick Questions -->
+    <div class="catalog-quick-questions">
+      <button>✨ I'm new to coding, what courses should I take?</button>
+      <button>✨ What can I learn for my career?</button>
+      <button>✨ What projects can help me showcase my skills?</button>
+      <button>✨ How can I earn certificates?</button>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="catalog-search-bar">
+      <input type="text" placeholder="Ask your question for our AI Learning Assistant">
+      <button>➔</button>
+    </div>
+
+    <a href="#" class="catalog-quiz-link">Not sure where to begin? Take our quiz →</a>
+  </div>
+
+  <!-- 🔹 CATÁLOGO -->
+  <div class="catalog-main">
+    <div class="catalog-main-inner">
+      <aside class="catalog-sidebar">
+        <h3>All topics</h3>
+        <ul>
+          <li>AI</li>
+          <li>Bash/Shell</li>
+          <li>C</li>
+          <li>C#</li>
+          <li>C++</li>
+          <li>Certification prep <span class="new-badge">New</span></li>
+          <li>Cloud computing</li>
+        </ul>
+      </aside>
+
+      <section class="catalog-content">
+        <div style="display: flex; align-items: center; justify-content: space-between;">
+          <h2>Trending subjects &amp; languages</h2>
+          <div class="catalog-nav-arrows">
+            <button>&lt;</button>
+            <button>&gt;</button>
+          </div>
+        </div>
+
+        <!-- Tarjetas -->
+        <div class="catalog-trending-row">
+          <div class="catalog-card sql">
+            <div class="catalog-card-bg"></div>
+            <div class="catalog-card-label">Explore all</div>
+            <div class="catalog-card-title">SQL</div>
+          </div>
+          <div class="catalog-card cyber">
+            <div class="catalog-card-bg"></div>
+            <div class="catalog-card-label">Explore all</div>
+            <div class="catalog-card-title">Cybersecurity</div>
+          </div>
+          <div class="catalog-card data">
+            <div class="catalog-card-bg"></div>
+            <div class="catalog-card-label">Explore all</div>
+            <div class="catalog-card-title">Data science</div>
+            <span class="catalog-card-badge">New</span>
+          </div>
+        </div>
+
+        <!-- NUEVA SECCIÓN: Popular Languages -->
+        <h2 style="margin-top:2.5rem;">Popular Languages</h2>
+        <div class="catalog-trending-row">
+          <div class="catalog-card" style="border-bottom:8px solid #ffd600;">
+            <div class="catalog-card-bg"></div>
+            <div class="catalog-card-label">Explore all</div>
+            <div class="catalog-card-title">Python</div>
+          </div>
+          <div class="catalog-card" style="border-bottom:8px solid #0099ff;">
+            <div class="catalog-card-bg"></div>
+            <div class="catalog-card-label">Explore all</div>
+            <div class="catalog-card-title">JavaScript</div>
+          </div>
+          <div class="catalog-card" style="border-bottom:8px solid #00c853;">
+            <div class="catalog-card-bg"></div>
+            <div class="catalog-card-label">Explore all</div>
+            <div class="catalog-card-title">Java</div>
+            <span class="catalog-card-badge">Hot</span>
+          </div>
+        </div>
+
+        <!-- NUEVA SECCIÓN: In-demand Skills -->
+        <h2 style="margin-top:2.5rem;">In-demand Skills</h2>
+        <div class="catalog-trending-row">
+          <div class="catalog-card" style="border-bottom:8px solid #a259ff;">
+            <div class="catalog-card-bg"></div>
+            <div class="catalog-card-label">Explore all</div>
+            <div class="catalog-card-title">Machine Learning</div>
+          </div>
+          <div class="catalog-card" style="border-bottom:8px solid #00e6e6;">
+            <div class="catalog-card-bg"></div>
+            <div class="catalog-card-label">Explore all</div>
+            <div class="catalog-card-title">DevOps</div>
+          </div>
+          <div class="catalog-card" style="border-bottom:8px solid #ff4d4f;">
+            <div class="catalog-card-bg"></div>
+            <div class="catalog-card-label">Explore all</div>
+            <div class="catalog-card-title">Cybersecurity</div>
+            <span class="catalog-card-badge">Trending</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratorio 1</title>
+  <meta name="description" content="Página de practica HTML5">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    height: 100vh;
+    width: 100%;
+    background-color: #fff;
+  }
+
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .exercise-section {
+    width: 60%;
+  }
+
+  .exercise-header {
+    border: 1px solid black;
+    padding: 12px;
+    margin: 12px;
+  }
+
+  .ex-container {
+    margin: 12px;
+    border: 1px solid black;
+    padding: 12px;
+  }
+
+  iframe {
+    width: 100%;
+
+  }
+
+  form {
+    border: 1px solid black;
+    margin: 12px auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+  }
+
+  table {
+    border-collapse: collapse;
+    border: 1px solid #000;
+    width: 70%;
+    text-align: center;
+    margin: 12px auto;
+  }
+
+  td,
+  th {
+    border: 1px solid #000;
+    padding: 6px;
+  }
+
+  caption {
+    caption-side: top;
+    font-weight: bold;
+    margin: 8px;
+  }
+
+  header {
+    border-bottom: 1px solid black;
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+  }
+</style></head>
+
+
+<body class="">
+  <main>
+    <header>
+      <p>INGENIERÍA WEB Y APLICACIONES MÓVILES</p>
+    </header>
+    <section class="exercise-section">
+      <div class="exercise-header">
+        <p>1. Crea un archivo index.html con la estructura base arriba. Cambia el title a tu nombre.</p>
+      </div>
+      <div class="ex-container">
+        <iframe src="./Laboratorio 2_files/saved_resource.html"></iframe>
+      </div>
+    </section>
+
+    <meta name="description" content="Página de practica HTML5">
+    <link rel="shortcut icon" href="https://www.pngegg.com/en/png-bxwiz" type="image/x-icon">
+
+    <section class="exercise-section">
+      <div class="exercise-header">
+        <p>2. Arma una página con header/nav arriba, dos section con al menos un article cada una, y footer simple.</p>
+      </div>
+      <div class="ex-container">
+        <iframe style="width:100%; height:420px; border:0;" src="./Laboratorio 2_files/saved_resource(1).html"></iframe>
+      </div>
+    </section>
+
+    <section class="exercise-section">
+      <div class="exercise-header">
+        <p>3. Escribe un artículo con un párrafo que incluya abbr, mark y una fecha con time</p>
+      </div>
+      <div class="ex-container">
+        <article>
+          <h1>Energía Solar: Fuente Inagotable de Futuro</h1>
+          <h2>Introducción</h2>
+          <p>
+            La <strong>energía solar</strong> es una de las principales alternativas frente al uso de combustibles
+            fósiles.
+            Desde el <time datetime="1954-04-25">25 de abril de 1954</time>, cuando se desarrolló la primera celda
+            fotovoltaica de silicio, el campo ha crecido de manera exponencial.
+            Hoy en día, la <abbr title="International Renewable Energy Agency">IRENA</abbr> resalta su importancia
+            en la transición energética. Además, <mark>el aprovechamiento eficiente</mark> de esta energía
+            reduce la contaminación ambiental.
+            <small>Es clave para mitigar el cambio climático.</small>
+          </p>
+
+          <h3>Citas y referencias</h3>
+          <p>
+            En palabras de <cite>Einstein, Teoría del Efecto Fotoeléctrico</cite>,
+            <q>la luz puede liberar electrones de ciertos materiales</q>.
+            Este principio es la base de la tecnología solar fotovoltaica.
+          </p>
+
+          <blockquote cite="./Laboratorio 2_files/saved_resource">
+            La energía solar es la fuente de energía más abundante en la Tierra,
+            y cada hora el Sol entrega suficiente energía para abastecer al planeta por un año.
+          </blockquote>
+
+          <h4>Aplicaciones científicas</h4>
+          <p>
+            La energía solar se aplica en <span>paneles fotovoltaicos</span>, calentadores de agua
+            y hasta en investigación espacial.
+            Fórmulas como E = P·t o la notación H<sub>2</sub> para el hidrógeno verde
+            muestran cómo la tipografía científica permite expresar <em>precisión</em>.
+            Incluso, teorías modernas se apoyan en expresiones como E = mc<sup>2</sup>.
+          </p>
+
+          <h5>Ejemplo en código</h5>
+          <pre>        <code>
+          // Cálculo de potencia solar
+          const potencia = areaPanel * radiacionSolar * eficiencia;
+          console.log("Potencia generada:", potencia);
+        </code>
+      </pre>
+
+          <h6>Conclusión</h6>
+          <p>
+            La práctica de aprovechar la energía solar es esencial para un futuro sostenible.
+            Con <abbr title="HyperText Markup Language">HTML</abbr> podemos documentar, educar y difundir
+            información científica con <strong>claridad</strong>, <em>precisión</em> y
+            <mark>accesibilidad</mark> para todos.
+          </p>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="exercise-section">
+      <div class="exercise-header">
+        <p>4. Crea una lista ordenada de ingredientes para una receta cacera.</p>
+      </div>
+      <div class="ex-container">
+        <h2>Arroz con Pollo</h2>
+
+        <div style="display: flex; justify-content: space-around; padding: 12px;">
+          <div>
+            <h3>Ingredientes</h3>
+            <ol>
+              <li>2 tazas de arroz</li>
+              <li>500 g de pollo en trozos</li>
+              <li>1 cebolla picada</li>
+              <li>1 pimiento rojo picado</li>
+              <li>2 dientes de ajo picados</li>
+              <li>1 taza de arvejas</li>
+              <li>3 cucharadas de aceite</li>
+              <li>Sal y pimienta al gusto</li>
+              <li>Caldo de pollo (aprox. 4 tazas)</li>
+            </ol>
+          </div>
+          <img src="./Laboratorio 2_files/arroz-con-pollo-peruano.jpg" alt="Arroz con Pollo" style="width:300px; border:0;">
+        </div>
+        <div style="margin: 16px; padding: 12px;">
+          <h3>Preparación</h3>
+          <ol>
+            <li>Calienta el aceite en una sartén grande y dora los trozos de pollo. Retira y reserva.</li>
+            <li>En la misma sartén, sofríe la cebolla, el pimiento y el ajo hasta que estén tiernos.</li>
+            <li>Agrega el arroz y mezcla bien con el sofrito.</li>
+            <li>Incorpora el pollo, las arvejas, sal y pimienta.</li>
+            <li>Vierte el caldo de pollo y cocina a fuego medio hasta que el arroz esté cocido y el líquido se absorba.
+            </li>
+            <li>Sirve caliente y disfruta.</li>
+          </ol>
+        </div>
+
+      </div>
+    </section>
+
+
+
+    <section class="exercise-section">
+      <div class="exercise-header">
+        <p>5. Crea un enlace externo facebook en una nueva pestaña y una imagen con alt descriptivo.</p>
+      </div>
+      <div class="ex-container" style="text-align: center;">
+        <!-- Enlace externo a Facebook que abre en una nueva pestaña -->
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" title="Ir a Facebook" aria-label="Enlace a Facebook">
+          <img src="./Laboratorio 2_files/Facebook_f_logo_(2019).svg" alt="Logo oficial de Facebook en color azul" style="width:80px; border:0;" loading="lazy">
+        </a>
+      </div>
+    </section>
+
+    <section class="exercise-section">
+      <div class="exercise-header">
+        <p>6. Crea una tabla con 5 filas de datos y un caption descriptivo</p>
+      </div>
+      <div class="ex-container">
+        <table>
+          <caption>
+            Inventario de Productos en Almacén
+          </caption>
+          <thead>
+            <tr>
+              <th>Código</th>
+              <th>Producto</th>
+              <th>Categoría</th>
+              <th>Cantidad</th>
+              <th>Precio Unitario</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>P001</td>
+              <td>Arroz 5kg</td>
+              <td>Granos</td>
+              <td>20</td>
+              <td>S/ 25.00</td>
+              <td>S/ 500.00</td>
+            </tr>
+            <tr>
+              <td>P002</td>
+              <td>Aceite 1L</td>
+              <td>Abarrotes</td>
+              <td>35</td>
+              <td>S/ 8.00</td>
+              <td>S/ 280.00</td>
+            </tr>
+            <tr>
+              <td>P003</td>
+              <td>Leche en polvo</td>
+              <td>Lácteos</td>
+              <td>15</td>
+              <td>S/ 18.00</td>
+              <td>S/ 270.00</td>
+            </tr>
+            <tr>
+              <td>P004</td>
+              <td>Fideos 1kg</td>
+              <td>Pasta</td>
+              <td>40</td>
+              <td>S/ 6.00</td>
+              <td>S/ 240.00</td>
+            </tr>
+            <tr>
+              <td>P005</td>
+              <td>Azúcar 2kg</td>
+              <td>Dulces</td>
+              <td>25</td>
+              <td>S/ 12.00</td>
+              <td>S/ 300.00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="exercise-section">
+      <div class="exercise-header">
+        <p>7. Crea un details con un summary y un párrafo interno.</p>
+      </div>
+      <div class="ex-container">
+        <details>
+          <summary>¿Qué es la energía atómica?</summary>
+          <p>
+            La energía atómica es la que se libera en las reacciones nucleares, ya sea por
+            fisión (división de núcleos pesados) o fusión (unión de núcleos ligeros).
+            Se utiliza en centrales nucleares para generar electricidad y también tiene aplicaciones
+            en la medicina, la industria y la investigación científica.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <section class="exercise-section">
+      <div class="exercise-header">
+        <p>8. Dibuja un círculo en SVG (circle cx cy r).</p>
+      </div>
+      <div class="ex-container" style="text-align: center;">
+        <svg width="200" height="200" viewBox="0 0 200 200" role="img" aria-labelledby="tituloCirculo descCirculo" style="border:0;">
+          <title id="tituloCirculo">Círculo ejemplo</title>
+          <desc id="descCirculo">Círculo rojo centrado con borde negro.</desc>
+
+          <!-- Dibujo del círculo -->
+          <circle cx="100" cy="100" r="60" fill="red" stroke="black" stroke-width="3"></circle>
+        </svg>
+      </div>
+    </section>
+
+    <section class="exercise-section">
+      <div class="exercise-header">
+        <p>9. Crea un form con un texto requerido y un textarea.</p>
+      </div>
+      <div class="ex-container">
+        <form action="http://0x0.st/KbO9.html#" method="post" novalidate="">
+          <div>
+            <label for="nombre">Nombre<span class="required-mark" aria-hidden="true">*</span></label>
+            <!-- campo de texto requerido -->
+            <input id="nombre" name="nombre" type="text" required="" aria-required="true" placeholder="Escribe tu nombre completo" autocomplete="name">
+            <div class="hint" id="hint-nombre">El campo <strong>Nombre</strong> es obligatorio.</div>
+          </div>
+
+          <div>
+            <label for="mensaje">Mensaje</label>
+            <!-- textarea (no obligatorio) -->
+            <textarea id="mensaje" name="mensaje" rows="6" cols="40" placeholder="Escribe tu mensaje aquí (opcional)" aria-describedby="hint-mensaje"></textarea>
+            <div class="hint" id="hint-mensaje">Máx. recomendado 1000 caracteres.</div>
+          </div>
+
+          <div style="margin-top:12px;">
+            <button type="submit">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="exercise-section">
+      <div class="exercise-header">
+        <p>10. Usa email, tel con pattern, un range y un grupo radio.</p>
+      </div>
+      <div class="ex-container">
+        <form action="http://0x0.st/KbO9.html#" method="post" novalidate="">
+          <!-- Email -->
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" required="" placeholder="ejemplo@dominio.com">
+
+          <!-- Teléfono con patrón -->
+          <label for="telefono">Número de teléfono (9 dígitos)</label>
+          <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" required="" placeholder="987654321">
+
+          <!-- Range -->
+          <label for="nivel">Nivel de satisfacción (1 a 10)</label>
+          <input type="range" id="nivel" name="nivel" min="1" max="10" value="5">
+
+          <!-- Grupo radio -->
+          <fieldset style="margin-top:15px; border:0; padding:0;">
+            <legend style="font-weight:bold;">Género</legend>
+            <div class="radio-group">
+              <label><input type="radio" name="genero" value="masculino" required=""> Masculino</label>
+              <label><input type="radio" name="genero" value="femenino"> Femenino</label>
+              <label><input type="radio" name="genero" value="otro"> Otro</label>
+            </div>
+          </fieldset>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="exercise-section">
+      <div class="exercise-header">
+        <p>11. Crea un select con optgroup y un datalist de 3 opciones</p>
+      </div>
+      <div class="ex-container">
+        <h2>Ejemplos de selección</h2>
+
+        <!-- Select con optgroup -->
+        <label for="producto">Selecciona un producto</label>
+        <select id="producto" name="producto" required="" aria-required="true">
+          <optgroup label="Granos">
+            <option value="arroz_5kg">Arroz 5kg</option>
+            <option value="fideos_1kg">Fideos 1kg</option>
+          </optgroup>
+          <optgroup label="Abarrotes">
+            <option value="aceite_1l">Aceite 1L</option>
+            <option value="azucar_2kg">Azúcar 2kg</option>
+          </optgroup>
+        </select>
+
+        <!-- Datalist -->
+        <label for="proveedor">Proveedor (sugerencias)</label>
+        <input list="proveedores" id="proveedor" name="proveedor" placeholder="Elige o escribe...">
+        <datalist id="proveedores">
+          <option value="Distribuciones Andina"></option>
+          <option value="Suministros del Norte"></option>
+          <option value="Alimentos Unidos S.A."></option>
+        </datalist>
+      </div>
+    </section>
+    <section class="exercise-section">
+      <div class="exercise-header">
+        12. Crear los siguientes formularios y las tablas de listado de datos para un sistema de ventas
+        <details>
+          <summary>Nota</summary>
+          Deben ser 5 tablas y 5 formularios ya que son Clases entidades (Categoría,Producto, Cliente, Venta, Usuario)
+        </details>
+      </div>
+      <div class="ex-container">
+        <h3 style="text-align: center;">Formulario categoría</h3>
+        <form>
+          <div class="mb-3">
+            <label>Código</label>
+            <input type="text" class="form-control" maxlength="30" required="">
+          </div>
+          <div class="mb-3">
+            <label>Denominación</label>
+            <input type="text" class="form-control" minlength="2" maxlength="150" required="">
+          </div>
+          <div class="mb-3">
+            <label>Descripción</label>
+            <textarea class="form-control"></textarea>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" class="form-check-input" checked="">
+            <label class="form-check-label">Activo</label>
+          </div>
+          <button type="submit" class="btn btn-primary">Guardar</button>
+        </form>
+
+        <table class="table table-bordered">
+          <caption> Tabla categoría</caption>
+          <thead>
+            <tr>
+              <th>Código</th>
+              <th>Denominación</th>
+              <th>Descripción</th>
+              <th>Activo</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>C001</td>
+              <td>Bebidas</td>
+              <td>Refrescos y jugos</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>C002</td>
+              <td>Lácteos</td>
+              <td>Leche, yogurt, quesos</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>C003</td>
+              <td>Abarrotes</td>
+              <td>Granos, arroz, fideos</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>C004</td>
+              <td>Snacks</td>
+              <td>Papas, galletas, dulces</td>
+              <td>No</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>C005</td>
+              <td>Limpieza</td>
+              <td>Artículos de aseo</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3 style="text-align: center;">Formulario producto</h3>
+        <form>
+          <div class="mb-3">
+            <label>SKU</label>
+            <input type="text" class="form-control" maxlength="40" required="">
+          </div>
+          <div class="mb-3">
+            <label>Denominación</label>
+            <input type="text" class="form-control" minlength="2" maxlength="200" required="">
+          </div>
+          <div class="mb-3">
+            <label>Categoría</label>
+            <select class="form-control" required="">
+              <option value="1">1</option>
+              <option value="1">2</option>
+              <option value="1">3</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label>Unidad de medida</label>
+            <select class="form-control" required="">
+              <option>Unidad</option>
+              <option>Caja</option>
+              <option>Frasco</option>
+            </select>
+          </div>
+          <div class="row">
+            <div class="col">
+              <label>Stock</label>
+              <input type="number" class="form-control" min="0" step="1" required="">
+            </div>
+            <div class="col">
+              <label>Stock mínimo</label>
+              <input type="number" class="form-control" min="0" step="1" required="">
+            </div>
+          </div>
+          <div class="row mt-2">
+            <div class="col">
+              <label>Precio compra</label>
+              <input type="number" class="form-control" min="0" step="0.01" required="">
+            </div>
+            <div class="col">
+              <label>Precio venta</label>
+              <input type="number" class="form-control" min="0" step="0.01" required="">
+            </div>
+          </div>
+          <div class="mb-3 mt-2">
+            <label>Tipo impuesto</label>
+            <select class="form-control">
+              <option>Exonerado</option>
+              <option>18%</option>
+              <option>Inafecto</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label>% Impuesto</label>
+            <input type="number" class="form-control" step="0.01" value="18.00">
+          </div>
+          <div class="row">
+            <div class="col">
+              <label>Fecha vencimiento</label>
+              <input type="date" class="form-control">
+            </div>
+            <div class="col">
+              <label>Lote</label>
+              <input type="text" class="form-control">
+            </div>
+          </div>
+          <div class="mb-3 mt-2">
+            <label>Marca</label>
+            <input type="text" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label>Descripción</label>
+            <textarea class="form-control"></textarea>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" class="form-check-input" checked="">
+            <label class="form-check-label">Activo</label>
+          </div>
+          <button type="submit" class="btn btn-primary">Guardar</button>
+        </form>
+
+        <table class="table table-striped">
+          <caption>Tabla producto</caption>
+          <thead>
+            <tr>
+              <th>SKU</th>
+              <th>Denominación</th>
+              <th>Categoría</th>
+              <th>Unidad</th>
+              <th>Stock</th>
+              <th>Stock mínimo</th>
+              <th>Precio Compra</th>
+              <th>Precio Venta</th>
+              <th>Impuesto</th>
+              <th>Fecha Vencimiento</th>
+              <th>Lote</th>
+              <th>Marca</th>
+              <th>Descripción</th>
+              <th>Activo</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>P001</td>
+              <td>Coca Cola 500ml</td>
+              <td>Bebidas</td>
+              <td>Unidad</td>
+              <td>50</td>
+              <td>10</td>
+              <td>2.00</td>
+              <td>3.00</td>
+              <td>18%</td>
+              <td>2026-01-01</td>
+              <td>L001</td>
+              <td>Coca Cola</td>
+              <td>Gaseosa clásica</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>P002</td>
+              <td>Leche Gloria 1L</td>
+              <td>Lácteos</td>
+              <td>Caja</td>
+              <td>120</td>
+              <td>20</td>
+              <td>3.50</td>
+              <td>4.50</td>
+              <td>18%</td>
+              <td>2025-12-15</td>
+              <td>L002</td>
+              <td>Gloria</td>
+              <td>Leche evaporada</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>P003</td>
+              <td>Arroz Costeño 5kg</td>
+              <td>Abarrotes</td>
+              <td>Unidad</td>
+              <td>80</td>
+              <td>15</td>
+              <td>14.00</td>
+              <td>18.00</td>
+              <td>18%</td>
+              <td>2027-05-20</td>
+              <td>L003</td>
+              <td>Costeño</td>
+              <td>Arroz grano largo</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>P004</td>
+              <td>Galletas Oreo</td>
+              <td>Snacks</td>
+              <td>Paquete</td>
+              <td>40</td>
+              <td>10</td>
+              <td>1.20</td>
+              <td>2.00</td>
+              <td>18%</td>
+              <td>2025-11-10</td>
+              <td>L004</td>
+              <td>Nabisco</td>
+              <td>Galletas rellenas</td>
+              <td>No</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>P005</td>
+              <td>Detergente Ariel 1kg</td>
+              <td>Limpieza</td>
+              <td>Unidad</td>
+              <td>60</td>
+              <td>10</td>
+              <td>10.00</td>
+              <td>12.50</td>
+              <td>18%</td>
+              <td>2026-03-01</td>
+              <td>L005</td>
+              <td>P&amp;G</td>
+              <td>Polvo para lavar</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3 style="text-align: center;">Formulario cliente</h3>
+        <form>
+          <div class="mb-3">
+            <label>Tipo Documento</label>
+            <select class="form-control" required="">
+              <option>DNI</option>
+              <option>RUC</option>
+              <option>CE</option>
+              <option>Pasaporte</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label>Número Documento</label>
+            <input type="text" class="form-control" required="" pattern="^[0-9]{8}$">
+          </div>
+          <div class="row">
+            <div class="col">
+              <label>Nombres</label>
+              <input type="text" class="form-control">
+            </div>
+            <div class="col">
+              <label>Apellidos</label>
+              <input type="text" class="form-control">
+            </div>
+          </div>
+          <div class="mb-3">
+            <label>Correo</label>
+            <input type="email" class="form-control">
+          </div>
+          <div class="row">
+            <div class="col">
+              <label>Celular</label>
+              <input type="text" class="form-control" pattern="^9[0-9]{8}$">
+            </div>
+            <div class="col">
+              <label>Teléfono</label>
+              <input type="text" class="form-control">
+            </div>
+          </div>
+          <div class="mb-3">
+            <label>Dirección</label>
+            <input type="text" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label>Sexo</label><br>
+            <input type="radio" name="sexo"> Masculino
+            <input type="radio" name="sexo"> Femenino
+          </div>
+          <div class="mb-3">
+            <label>Fecha nacimiento</label>
+            <input type="date" class="form-control">
+          </div>
+          <div class="form-check">
+            <input type="checkbox" class="form-check-input" checked="">
+            <label class="form-check-label">Activo</label>
+          </div>
+          <button type="submit" class="btn btn-primary">Guardar</button>
+        </form>
+
+        <table class="table">
+          <caption>Tabla cliente</caption>
+          <thead>
+            <tr>
+              <th>Tipo Doc</th>
+              <th>Número</th>
+              <th>Nombres</th>
+              <th>Apellidos</th>
+              <th>Correo</th>
+              <th>Celular</th>
+              <th>Teléfono</th>
+              <th>Dirección</th>
+              <th>Sexo</th>
+              <th>F. Nacimiento</th>
+              <th>Activo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DNI</td>
+              <td>71882661</td>
+              <td>Juan</td>
+              <td>Ramirez</td>
+              <td>juan@mail.com</td>
+              <td>987654321</td>
+              <td>0123456</td>
+              <td>Av. Lima 123</td>
+              <td>M</td>
+              <td>1990-05-10</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>RUC</td>
+              <td>20123456789</td>
+              <td>Panadería</td>
+              <td>La Espiga</td>
+              <td>espiga@mail.com</td>
+              <td>--</td>
+              <td>0145678</td>
+              <td>Jr. Flores 456</td>
+              <td>-</td>
+              <td>2000-01-01</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>DNI</td>
+              <td>45678912</td>
+              <td>Lucia</td>
+              <td>Gómez</td>
+              <td>lucia@mail.com</td>
+              <td>912345678</td>
+              <td>--</td>
+              <td>Calle Sol 321</td>
+              <td>F</td>
+              <td>1995-09-15</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>CE</td>
+              <td>X123456</td>
+              <td>Mark</td>
+              <td>Johnson</td>
+              <td>mark@mail.com</td>
+              <td>--</td>
+              <td>--</td>
+              <td>Av. Central 222</td>
+              <td>M</td>
+              <td>1988-07-20</td>
+              <td>No</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>DNI</td>
+              <td>87654321</td>
+              <td>Carlos</td>
+              <td>Pérez</td>
+              <td>carlos@mail.com</td>
+              <td>998877665</td>
+              <td>--</td>
+              <td>Jr. Las Flores</td>
+              <td>M</td>
+              <td>1992-03-30</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3 style="text-align: center;">Formulario venta</h3>
+        <form>
+          <div class="mb-3">
+            <label>Fecha emisión</label>
+            <input type="datetime-local" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label>Almacen</label>
+            <select class="form-control">
+              <option>Centro</option>
+              <option>Oeste</option>
+              <option>Sur</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label>Cliente</label>
+            <select class="form-control">
+              <option>Juan Ramirez</option>
+              <option>Lucia Ramirez</option>
+              <option>Juan Garcia</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label>Tipo Comprobante</label>
+            <select class="form-control" required="">
+              <option>Boleta</option>
+              <option>Factura</option>
+              <option>Nota Venta</option>
+            </select>
+          </div>
+          <div class="row">
+            <div class="col">
+              <label>Serie</label>
+              <input type="text" class="form-control" required="">
+            </div>
+            <div class="col">
+              <label>Número</label>
+              <input type="text" class="form-control" required="">
+            </div>
+          </div>
+          <div class="mb-3">
+            <label>Moneda</label>
+            <select class="form-control">
+              <option>PEN</option>
+              <option>USD</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label>Tipo Cambio</label>
+            <input type="number" step="0.01" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label>Forma de Pago</label>
+            <select class="form-control">
+              <option>Contado</option>
+              <option>Crédito</option>
+            </select>
+          </div>
+          <div class="row">
+            <div class="col">
+              <label>Días crédito</label>
+              <input type="number" class="form-control">
+            </div>
+            <div class="col">
+              <label>Fecha vencimiento</label>
+              <input type="date" class="form-control">
+            </div>
+          </div>
+          <div class="mb-3">
+            <label>Observaciones</label>
+            <textarea class="form-control"></textarea>
+          </div>
+          <button type="submit" class="btn btn-success">Registrar Venta</button>
+        </form>
+
+        <table class="table">
+          <caption>Tabla venta</caption>
+          <thead>
+            <tr>
+              <th>Fecha Emisión</th>
+              <th>Almacén</th>
+              <th>Cliente</th>
+              <th>Tipo Comp.</th>
+              <th>Serie</th>
+              <th>Número</th>
+              <th>Moneda</th>
+              <th>Tipo Cambio</th>
+              <th>Forma Pago</th>
+              <th>Días Crédito</th>
+              <th>Fecha Venc.</th>
+              <th>Observaciones</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2025-09-01 10:30</td>
+              <td>Centro</td>
+              <td>Juan Ramirez</td>
+              <td>Factura</td>
+              <td>F001</td>
+              <td>000123</td>
+              <td>PEN</td>
+              <td>1.00</td>
+              <td>Contado</td>
+              <td>-</td>
+              <td>-</td>
+              <td>Entrega inmediata</td>
+              <td>Editar / Anular</td>
+            </tr>
+            <tr>
+              <td>2025-09-02 11:00</td>
+              <td>Sur</td>
+              <td>Lucia Gómez</td>
+              <td>Boleta</td>
+              <td>B001</td>
+              <td>000456</td>
+              <td>PEN</td>
+              <td>1.00</td>
+              <td>Crédito</td>
+              <td>30</td>
+              <td>2025-10-02</td>
+              <td>-</td>
+              <td>Editar / Anular</td>
+            </tr>
+            <tr>
+              <td>2025-09-03 09:15</td>
+              <td>Oeste</td>
+              <td>Panadería La Espiga</td>
+              <td>Factura</td>
+              <td>F002</td>
+              <td>000789</td>
+              <td>USD</td>
+              <td>3.85</td>
+              <td>Contado</td>
+              <td>-</td>
+              <td>-</td>
+              <td>Pagado en dólares</td>
+              <td>Editar / Anular</td>
+            </tr>
+            <tr>
+              <td>2025-09-03 16:00</td>
+              <td>Centro</td>
+              <td>Carlos Pérez</td>
+              <td>Nota Venta</td>
+              <td>N001</td>
+              <td>000321</td>
+              <td>PEN</td>
+              <td>1.00</td>
+              <td>Contado</td>
+              <td>-</td>
+              <td>-</td>
+              <td>Promoción aplicada</td>
+              <td>Editar / Anular</td>
+            </tr>
+            <tr>
+              <td>2025-09-04 12:20</td>
+              <td>Sur</td>
+              <td>Mark Johnson</td>
+              <td>Factura</td>
+              <td>F003</td>
+              <td>000654</td>
+              <td>USD</td>
+              <td>3.85</td>
+              <td>Crédito</td>
+              <td>15</td>
+              <td>2025-09-19</td>
+              <td>Pago pendiente</td>
+              <td>Editar / Anular</td>
+            </tr>
+          </tbody>
+        </table>
+        <h3 style="text-align: center;">Formulario usuario/vendedor</h3>
+        <form>
+          <div class="row">
+            <div class="col">
+              <label>Nombres</label>
+              <input type="text" class="form-control" required="">
+            </div>
+            <div class="col">
+              <label>Apellidos</label>
+              <input type="text" class="form-control" required="">
+            </div>
+          </div>
+          <div class="mb-3 mt-2">
+            <label>Usuario</label>
+            <input type="text" class="form-control" required="">
+          </div>
+          <div class="mb-3">
+            <label>Correo</label>
+            <input type="email" class="form-control" required="">
+          </div>
+          <div class="mb-3">
+            <label>Password</label>
+            <input type="password" class="form-control" required="">
+          </div>
+          <div class="mb-3">
+            <label>Confirmar Password</label>
+            <input type="password" class="form-control" required="">
+          </div>
+          <div class="mb-3">
+            <label>Rol</label>
+            <select class="form-control">
+              <option>Admin</option>
+              <option>Vendedor</option>
+              <option>Cajero</option>
+            </select>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" class="form-check-input" checked="">
+            <label class="form-check-label">Activo</label>
+          </div>
+          <button type="submit" class="btn btn-primary">Guardar</button>
+        </form>
+
+        <table class="table">
+          <caption>Tabla usuario/vendedor</caption>
+          <thead>
+            <tr>
+              <th>Usuario</th>
+              <th>Nombres</th>
+              <th>Apellidos</th>
+              <th>Correo</th>
+              <th>Rol</th>
+              <th>Activo</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>sramirez</td>
+              <td>Juan</td>
+              <td>Ramirez</td>
+              <td>juan@tienda.com</td>
+              <td>Admin</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>lgomez</td>
+              <td>Lucia</td>
+              <td>Gómez</td>
+              <td>lucia@tienda.com</td>
+              <td>Vendedor</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>cperez</td>
+              <td>Carlos</td>
+              <td>Pérez</td>
+              <td>carlos@tienda.com</td>
+              <td>Cajero</td>
+              <td>No</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>mjohnson</td>
+              <td>Mark</td>
+              <td>Johnson</td>
+              <td>mark@tienda.com</td>
+              <td>Vendedor</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+            <tr>
+              <td>admin</td>
+              <td>Sistema</td>
+              <td>Principal</td>
+              <td>admin@tienda.com</td>
+              <td>Admin</td>
+              <td>Sí</td>
+              <td>Editar / Eliminar</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+
+</body></html>

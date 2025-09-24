@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roadmap con Ventana de Información</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      height: 100vh;
+    }
+
+    /* Sidebar */
+    #sidebar {
+      width: 220px;
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+
+    #sidebar h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    #sidebar button {
+      display: block;
+      width: 100%;
+      margin: 8px 0;
+      padding: 8px;
+      background: #34495e;
+      border: none;
+      color: white;
+      cursor: pointer;
+      text-align: left;
+      border-radius: 5px;
+    }
+
+    #sidebar button:hover {
+      background: #3d566e;
+    }
+
+    /* Menú de formas */
+    #shapeMenu {
+      display: none;
+      background: #34495e;
+      padding: 10px;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    #shapeMenu button {
+      width: auto;
+      display: inline-block;
+      margin: 5px;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 50%;
+      text-align: center;
+    }
+
+    /* Área principal */
+    #canvas {
+      flex-grow: 1;
+      position: relative;
+      background: #f9f9f9;
+      border-left: 1px solid #ccc;
+      overflow: hidden;
+    }
+
+    /* SVG para líneas */
+    #connections {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    /* Nodo */
+    .node {
+      position: absolute;
+      min-width: 80px;
+      min-height: 50px;
+      padding: 20px;
+      border: 2px solid lightblue;
+      border-radius: 10px;
+      background: white;
+      cursor: move;
+      text-align: center;
+      transition: 0.2s;
+      box-sizing: border-box;
+    }
+
+    /* Controles ocultos */
+    .controls {
+      display: none;
+    }
+
+    .node:hover .controls {
+      display: block;
+    }
+
+    /* Botones */
+    .btn {
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+      border: none;
+      background: dodgerblue;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      text-align: center;
+      line-height: 22px;
+      position: absolute;
+    }
+
+    .btn.yellow {
+      background: gold;
+      color: black;
+    }
+
+    /* Ubicaciones de los botones */
+    .btn[data-dir="down"] {
+      bottom: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    .btn[data-dir="right"] {
+      right: -15px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .btn[data-dir="left"] {
+      left: -15px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .btn[data-dir="up"] {
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    /* --- Modal --- */
+    #modalOverlay {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.5);
+      justify-content: center;
+      align-items: center;
+    }
+
+    #modal {
+      background: white;
+      width: 50%;
+      height: 50%;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    #modal h2 {
+      margin: 0;
+    }
+
+    #closeModal {
+      align-self: flex-end;
+      padding: 6px 12px;
+      border: none;
+      background: crimson;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    #closeModal:hover {
+      background: darkred;
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div id="sidebar">
+    <h3>Opciones</h3>
+    <button id="toggleShapeMenu">Cambiar forma de botón</button>
+    <div id="shapeMenu">
+      <button class="shape">+</button>
+      <button class="shape">-</button>
+      <button class="shape">✱</button>
+      <button class="shape">✔</button>
+    </div>
+
+    <h3>Tipo de línea</h3>
+    <button class="lineType" data-type="recta">Recta</button>
+    <button class="lineType" data-type="curva">Curva</button>
+    <button class="lineType" data-type="zigzag">Zigzag</button>
+    <button class="lineType" data-type="discontinua">Discontinua</button>
+  </div>
+
+  <!-- Canvas -->
+  <div id="canvas">
+    <svg id="connections"></svg>
+  </div>
+  
+  <!-- Modal -->
+  <div id="modalOverlay">
+    <div id="modal">
+      <button id="closeModal">X</button>
+      <h2 id="modalTitle">Información del Nodo</h2>
+      <p id="modalContent">Aquí irá la información del nodo seleccionado.</p>
+    </div>
+  </div>
+
+  <script>
+    const canvas = document.getElementById("canvas");
+    const svg = document.getElementById("connections");
+    const toggleShapeMenu = document.getElementById("toggleShapeMenu");
+    const shapeMenu = document.getElementById("shapeMenu");
+
+    const modalOverlay = document.getElementById("modalOverlay");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalContent = document.getElementById("modalContent");
+    const closeModal = document.getElementById("closeModal");
+
+    let currentShape = "+";
+    let currentLineType = "recta";
+    let nodeId = 0;
+    const connections = [];
+
+    toggleShapeMenu.addEventListener("click", () => {
+      shapeMenu.style.display = shapeMenu.style.display === "block" ? "none" : "block";
+    });
+
+    document.querySelectorAll(".shape").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentShape = btn.textContent;
+        shapeMenu.style.display = "none";
+      });
+    });
+
+    document.querySelectorAll(".lineType").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentLineType = btn.dataset.type;
+        drawConnections();
+      });
+    });
+
+    function drawConnections() {
+      svg.innerHTML = "";
+      connections.forEach(({ parent, child }) => {
+        const parentRect = parent.getBoundingClientRect();
+        const childRect = child.getBoundingClientRect();
+        const canvasRect = canvas.getBoundingClientRect();
+
+        const x1 = parentRect.left + parentRect.width / 2 - canvasRect.left;
+        const y1 = parentRect.top + parentRect.height / 2 - canvasRect.top;
+        const x2 = childRect.left + childRect.width / 2 - canvasRect.left;
+        const y2 = childRect.top + childRect.height / 2 - canvasRect.top;
+
+        let path;
+        if (currentLineType === "recta") {
+          path = `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="black" stroke-width="2"/>`;
+        } else if (currentLineType === "curva") {
+          const cx = (x1 + x2) / 2;
+          const cy = Math.min(y1, y2) - 60;
+          path = `<path d="M ${x1},${y1} Q ${cx},${cy} ${x2},${y2}" stroke="black" fill="none" stroke-width="2"/>`;
+        } else if (currentLineType === "zigzag") {
+          const midX = (x1 + x2) / 2;
+          path = `<polyline points="${x1},${y1} ${midX},${y1} ${midX},${y2} ${x2},${y2}" stroke="black" fill="none" stroke-width="2"/>`;
+        } else if (currentLineType === "discontinua") {
+          path = `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="black" stroke-width="2" stroke-dasharray="6,4"/>`;
+        }
+
+        svg.insertAdjacentHTML("beforeend", path);
+      });
+    }
+
+    function createNode(x, y, color = "blue", parent = null) {
+      nodeId++;
+      const node = document.createElement("div");
+      node.classList.add("node");
+      node.style.left = x + "px";
+      node.style.top = y + "px";
+      node.style.width = "120px";
+      node.style.height = "80px";
+      node.style.borderColor = color;
+      node.textContent = "Nodo " + nodeId;
+      
+      const controls = document.createElement("div");
+      controls.classList.add("controls");
+      controls.innerHTML = `
+        <button class="btn" data-dir="down">${currentShape}</button>
+        <button class="btn" data-dir="right">${currentShape}</button>
+        <button class="btn yellow" data-dir="left">${currentShape}</button>
+      `;
+      node.appendChild(controls);
+      
+      if (parent) {
+        connections.push({ parent, child: node });
+        drawConnections();
+      }
+
+
+      // Abrir modal al hacer clic en el nodo
+      node.addEventListener("click", (e) => {
+        if (e.target.classList.contains("btn")) return;
+
+        modalTitle.textContent = "Información del " + node.textContent;
+
+        // Aquí metemos los botones y el input
+        modalContent.innerHTML = `
+          <p id="nodeText">${node.textContent}</p>
+          <input id="editInput" type="text" value="${node.textContent}" style="display:none; width:90%; margin-top:10px;" />
+          <div style="margin-top:15px;">
+            <button id="editBtn">Modificar</button>
+            <button id="saveBtn" style="margin-left:10px;">Guardar</button>
+          </div>
+        `;
+
+        modalOverlay.style.display = "flex";
+
+        const nodeText = document.getElementById("nodeText");
+        const editInput = document.getElementById("editInput");
+        const editBtn = document.getElementById("editBtn");
+        const saveBtn = document.getElementById("saveBtn");
+
+        editBtn.addEventListener("click", () => {
+          nodeText.style.display = "none";
+          editInput.style.display = "block";
+          editInput.focus();
+        });
+
+        saveBtn.addEventListener("click", () => {
+          const newName = editInput.value.trim();
+          if (newName !== "") {
+            node.textContent = newName;       // Cambia el nombre del nodo
+            nodeText.textContent = newName;   // Cambia el texto en el modal
+          }
+          nodeText.style.display = "block";
+          editInput.style.display = "none";
+        });
+      });
+
+
+      // Mover nodo
+      let offsetX, offsetY, isDragging = false;
+      node.addEventListener("mousedown", (e) => {
+        if (e.target.classList.contains("btn")) return;
+        isDragging = true;
+        offsetX = e.offsetX;
+        offsetY = e.offsetY;
+      });
+      document.addEventListener("mousemove", (e) => {
+        if (!isDragging) return;
+        node.style.left = (e.pageX - canvas.offsetLeft - offsetX) + "px";
+        node.style.top = (e.pageY - canvas.offsetTop - offsetY) + "px";
+        drawConnections();
+      });
+      document.addEventListener("mouseup", () => isDragging = false);
+
+      // Crear nodos hijos
+      node.querySelectorAll(".btn").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const dir = btn.dataset.dir;
+          const rect = node.getBoundingClientRect();
+          const canvasRect = canvas.getBoundingClientRect();
+          let newX = rect.left - canvasRect.left;
+          let newY = rect.top - canvasRect.top;
+          let newColor = "blue";
+
+          if (dir === "down") newY += rect.height + 60;
+          if (dir === "right") newX += rect.width + 60;
+          if (dir === "left") { newX -= rect.width + 120; newColor = "yellow"; }
+
+          createNode(newX, newY, newColor, node);
+        });
+      });
+
+      canvas.appendChild(node);
+      drawConnections();
+    }
+
+    // Cerrar modal
+    closeModal.addEventListener("click", () => {
+      modalOverlay.style.display = "none";
+    });
+
+    // Crear nodo inicial
+    createNode(200, 100, "blue");
+  </script>
+</body>
+</html>

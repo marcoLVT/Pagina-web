@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jordan Alex - Roadmaps</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    /* --- Splash screen --- */
+    #splash {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: #0a0a0a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      transition: opacity 0.8s ease, visibility 0.8s ease;
+    }
+    #splash.fade-out {
+      opacity: 0;
+      visibility: hidden;
+    }
+    #splash h1 {
+      font-size: 2.5rem;
+      color: #00ffcc;
+      font-family: Arial, sans-serif;
+      animation: glow 2s infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00ffcc; }
+      to { text-shadow: 0 0 30px #00ffcc, 0 0 60px #00ffcc; }
+    }
+
+    /* --- Layout general --- */
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #f4f9fd;
+      display: flex;
+      flex-direction: column;
+    }
+
+    nav {
+      height: 60px;
+      flex-shrink: 0;
+    }
+
+    footer {
+      height: 40px;
+      flex-shrink: 0;
+      text-align: center;
+      background-color: #111;
+      color: #fff;
+      position: relative;
+      z-index: 10;
+    }
+
+    /* Cada sección ocupa toda la pantalla */
+    main {
+      width: 100%;
+      flex: 1 1 auto;
+      margin-left: 180px;
+    }
+
+    main > section {
+      min-height: 100vh;
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Ajusta el video para que no sobresalga */
+    .hero-video {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-video video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+      color: white;
+      text-align: center;
+      width: 100%;
+      padding: 0 2rem;
+    }
+
+    /* Colores de prueba para las secciones */
+    #parte2 { background-color: #3498db; color: white; }
+    #parte3 { background-color: #9b59b6; color: white; }
+    #parte2 > div, #parte3 > div {
+      text-align: center;
+      width: 100%;
+    }
+    /* Nueva grilla para la info de contacto */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      padding: 3rem 2rem;
+      background: #222;
+      color: #fff;
+      height: 100%;
+      width: 100%;
+      place-items: center; /* Centra vertical y horizontalmente */
+    }
+    .info-grid h3 {
+      margin-top: 0;
+      color: #00ffcc;
+    }
+    .info-grid ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .info-grid a {
+      color: #00ffcc;
+      text-decoration: none;
+    }
+    .info-grid a:hover {
+      text-decoration: underline;
+    }
+    /* Asegura que la sección #parte4 tenga el mismo tamaño que las demás */
+    #parte4 {
+      min-height: 100vh;
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    /* Estilos para la sección #parte2 */
+    #parte2 {
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+    .parte2-title {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .parte2-highlight {
+      color: #ffd600;
+      font-weight: bold;
+    }
+    .parte2-subtitle {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .parte2-stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+    }
+    .parte2-stat {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      padding: 2rem;
+      width: 180px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.3s;
+    }
+    .parte2-stat:hover {
+      transform: translateY(-5px);
+    }
+    .parte2-stat-num {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    .parte2-stat-icon {
+      margin-bottom: 0.5rem;
+    }
+    /* Botón destacado en Recursos Destacados */
+    .btn-register-highlight {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.75rem 1.5rem;
+      font-size: 1rem;
+      color: #fff;
+      background-color: #e67e22;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+    .btn-register-highlight:hover {
+      background-color: #d35400;
+    }
+    /* Estilos para las nuevas secciones de cuadros */
+    .cuadros-section {
+      padding: 4rem 2rem;
+      color: white;
+    }
+    .cuadros-title {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+    .cuadros-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+    .cuadro-card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      padding: 2rem;
+      width: 220px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      transition: transform 0.3s;
+    }
+    .cuadro-card:hover {
+      transform: translateY(-5px);
+    }
+    .cuadro-label {
+      font-size: 0.9rem;
+      color: #00ffcc;
+      margin-bottom: 0.5rem;
+    }
+    .cuadro-title {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin: 0;
+    }
+    .cuadro-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: #e67e22;
+      color: white;
+      padding: 0.2rem 0.5rem;
+      border-radius: 3px;
+      font-size: 0.8rem;
+    }
+    /* Colores de bordes para los cuadros */
+    .borde-amarillo { border: 2px solid #ffd600; }
+    .borde-azul { border: 2px solid #3498db; }
+    .borde-verde { border: 2px solid #2ecc71; }
+    .borde-morado { border: 2px solid #9b59b6; }
+    .borde-cyan { border: 2px solid #1abc9c; }
+    .borde-rojo { border: 2px solid #e74c3c; }
+
+    /* Scroll Navigation Bar */
+    .scroll-nav {
+      position: fixed;
+      top: 80px;
+      left: 0;
+      width: 180px;
+      height: calc(100vh - 80px);
+      background: #181c2f;
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 2rem 1rem 1rem 1.5rem;
+      gap: 1.2rem;
+      border-right: 1px solid #222;
+    }
+    .scroll-nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.08rem;
+      padding: 0.5rem 0.7rem;
+      border-radius: 6px;
+      transition: background 0.2s, color 0.2s;
+      font-weight: 500;
+      display: block;
+    }
+    .scroll-nav a.active,
+    .scroll-nav a:hover {
+      background: #00ffcc;
+      color: #181c2f;
+    }
+    @media (max-width: 900px) {
+      .scroll-nav {
+        display: none;
+      }
+      main {
+        margin-left: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Splash screen -->
+  <div id="splash">
+    <h1>⚡ Jordan Alex</h1>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="menu">
+    <div class="nav-left">
+      <h1 class="menu__logo logo-icon">Jordan Alex</h1>
+      <ul class="menu_links" id="menu-links"></ul>
+    </div>
+    <div class="menu__search">
+      <input type="text" class="input-field" placeholder="Buscar roadmaps...">
+      <button class="search-btn">🔍</button>
+    </div>
+    <div class="nav-right">
+      <a href="login.html" class="menu__link login-btn btn-glow">Iniciar sesión</a>
+      <a href="registro.html" class="menu__link login-btn btn-glow">Registro</a>
+    </div>
+    <div class="menu__toggle" id="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Scroll Navigation Bar -->
+  <nav class="scroll-nav">
+    <a href="#parte1">Inicio</a>
+    <a href="#parte2">Tecnología</a>
+    <a href="#parte3">Noticias</a>
+    <a href="#parte4-extra1">Historias</a>
+    <a href="#parte4-extra2">Recursos</a>
+    <a href="#lenguajes-populares">Lenguajes</a>
+    <a href="#habilidades-demanda">Habilidades</a>
+    <a href="#parte4">Contacto</a>
+  </nav>
+
+  <!-- Contenido principal -->
+  <main>
+    <!-- Parte 1: Hero Video -->
+    <section class="hero-video" id="parte1">
+      <video autoplay muted loop playsinline>
+        <source src="../assets/videos/video.mp4" type="video/mp4">
+        Tu navegador no soporta la etiqueta de video.
+      </video>
+      <div class="hero-overlay">
+        <h2>Bienvenido a Jordan Alex Roadmaps</h2>
+        <p>Explora y sigue nuestros distintos tipos de roadmaps para desarrollarte.</p>
+      </div>
+    </section>
+
+    <!-- Parte 2 -->
+    <section id="parte2">
+      <div class="parte2-content">
+        <h2 class="parte2-title">
+          Creemos en el potencial de la <span class="parte2-highlight">tecnología</span> para transformar la experiencia de aprendizaje.
+        </h2>
+        <p class="parte2-subtitle">
+          Descubre cómo impactamos la educación con tecnología innovadora.
+        </p>
+        <div class="parte2-stats-row">
+          <div class="parte2-stat fade-in delay-1">
+            <div class="parte2-stat-num">5+</div>
+            <div class="parte2-stat-desc">años en tecnología educativa</div>
+          </div>
+          <div class="parte2-stat fade-in delay-2">
+            <div class="parte2-stat-icon">
+              <!-- Sol: SVG simple -->
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="20" r="10" stroke="#FFD600" stroke-width="3"/>
+                <g stroke="#FFD600" stroke-width="2">
+                  <line x1="20" y1="2" x2="20" y2="10"/>
+                  <line x1="20" y1="30" x2="20" y2="38"/>
+                  <line x1="2" y1="20" x2="10" y2="20"/>
+                  <line x1="30" y1="20" x2="38" y2="20"/>
+                  <line x1="8" y1="8" x2="14" y2="14"/>
+                  <line x1="26" y1="26" x2="32" y2="32"/>
+                  <line x1="8" y1="32" x2="14" y2="26"/>
+                  <line x1="26" y1="14" x2="32" y2="8"/>
+                </g>
+              </svg>
+            </div>
+            <div class="parte2-stat-desc">Innovación y energía positiva</div>
+          </div>
+          <div class="parte2-stat fade-in delay-3">
+            <div class="parte2-stat-num">800</div>
+            <div class="parte2-stat-desc">escuelas colaboran mundialmente</div>
+          </div>
+          <div class="parte2-stat fade-in delay-4">
+            <div class="parte2-stat-num">15K</div>
+            <div class="parte2-stat-desc">educadores han adoptado nuestra plataforma</div>
+          </div>
+          <div class="parte2-stat fade-in delay-5">
+            <div class="parte2-stat-num">40+</div>
+            <div class="parte2-stat-desc">países con presencia</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parte 3 -->
+    <section id="parte3">
+      <div>
+        <h2>Noticias y Actualizaciones</h2>
+        <p>Extiende el alcance de tu nivel 2.</p>
+      </div>
+    </section>
+
+    <!-- Parte 4 -->
+    <section id="parte4-extra1">
+      <div>
+        <h2>Historias de Éxito</h2>
+        <p>Conoce testimonios y casos reales de quienes han transformado su aprendizaje con nosotros.</p>
+      </div>
+    </section>
+
+    <!-- Parte 5 -->
+    <section id="parte4-extra2">
+      <div>
+        <h2>Recursos Destacados</h2>
+        <p>Explora materiales, guías y herramientas recomendadas para potenciar tu desarrollo.</p>
+        <a href="registro.html" class="btn-register-highlight">Regístrate — es gratis</a>
+      </div>
+    </section>
+
+    <!-- Nueva Sección: Lenguajes Populares -->
+    <section class="cuadros-section" id="lenguajes-populares" style="background:#181c2f;">
+      <div class="cuadros-container">
+        <h2 class="cuadros-title">Lenguajes Populares</h2>
+        <div class="cuadros-row">
+          <div class="cuadro-card borde-amarillo">
+            <div class="cuadro-label">Explora todo</div>
+            <div class="cuadro-title">Python</div>
+          </div>
+          <div class="cuadro-card borde-azul">
+            <div class="cuadro-label">Explora todo</div>
+            <div class="cuadro-title">JavaScript</div>
+          </div>
+          <div class="cuadro-card borde-verde">
+            <div class="cuadro-label">Explora todo</div>
+            <div class="cuadro-title">Java</div>
+            <span class="cuadro-badge">Nuevo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nueva Sección: Habilidades en Demanda -->
+    <section class="cuadros-section" id="habilidades-demanda" style="background:#181c2f;">
+      <div class="cuadros-container">
+        <h2 class="cuadros-title">Habilidades en Demanda</h2>
+        <div class="cuadros-row">
+          <div class="cuadro-card borde-morado">
+            <div class="cuadro-label">Explora todo</div>
+            <div class="cuadro-title">Machine Learning</div>
+          </div>
+          <div class="cuadro-card borde-cyan">
+            <div class="cuadro-label">Explora todo</div>
+            <div class="cuadro-title">DevOps</div>
+          </div>
+          <div class="cuadro-card borde-rojo">
+            <div class="cuadro-label">Explora todo</div>
+            <div class="cuadro-title">Ciberseguridad</div>
+            <span class="cuadro-badge">Tendencia</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parte 4: Información y Contacto -->
+    <section id="parte4">
+      <div class="info-grid">
+        <div>
+          <h3>Jordan Alex</h3>
+          <ul>
+            <li><a href="#">Acerca de</a></li>
+            <li><a href="#">Servicios</a></li>
+            <li><a href="#">Roadmaps</a></li>
+            <li><a href="#">Proyectos</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Comunidad</h3>
+          <ul>
+            <li><a href="#">Desarrolladores</a></li>
+            <li><a href="#">Mentores</a></li>
+            <li><a href="#">Foro</a></li>
+            <li><a href="#">Eventos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Más</h3>
+          <ul>
+            <li><a href="#">Términos</a></li>
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Ayuda</a></li>
+            <li><a href="#">Recursos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contacto</h3>
+          <ul>
+            <li>Email: <a href="mailto:contacto@jordanalex.com">contacto@jordanalex.com</a></li>
+            <li>WhatsApp: <a href="https://wa.me/1234567890" target="_blank">+52 123 456 7890</a></li>
+            <li>
+              <a href="#" title="Facebook">Facebook</a> |
+              <a href="#" title="LinkedIn">LinkedIn</a> |
+              <a href="#" title="YouTube">YouTube</a> |
+              <a href="#" title="Instagram">Instagram</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Jordan Alex - Roadmaps</p>
+  </footer>
+
+  <!-- Script para ocultar splash screen -->
+  <script>
+    window.addEventListener("load", () => {
+      const splash = document.getElementById("splash");
+      setTimeout(() => {
+        splash.classList.add("fade-out");
+        splash.addEventListener("transitionend", () => {
+          splash.style.display = "none";
+        });
+      }, 2000);
+    });
+  </script>
+
+  <script src="assets/js/app.js"></script>
+  <script>
+    // Scrollspy: resalta el enlace activo
+    document.addEventListener('scroll', function() {
+      const sections = [
+        'parte1','parte2','parte3','parte4-extra1','parte4-extra2','lenguajes-populares','habilidades-demanda','parte4'
+      ];
+      let scrollPos = window.scrollY || window.pageYOffset;
+      let found = false;
+      for (let i = 0; i < sections.length; i++) {
+        const sec = document.getElementById(sections[i]);
+        if (sec && sec.offsetTop - 120 <= scrollPos) {
+          document.querySelectorAll('.scroll-nav a').forEach(a => a.classList.remove('active'));
+          document.querySelector('.scroll-nav a[href="#'+sections[i]+'"]').classList.add('active');
+          found = true;
+        }
+      }
+      if (!found) {
+        document.querySelectorAll('.scroll-nav a').forEach(a => a.classList.remove('active'));
+      }
+    });
+  </script>
+</body>
+</html>

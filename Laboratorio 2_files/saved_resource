@@ -1,0 +1,1741 @@
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+    
+
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>IRENA – International Renewable Energy Agency</title>
+<meta property="og:title" content="IRENA – International Renewable Energy Agency">
+
+    <meta name="logo" href="/-/media/Examples/Irena/Images/Navigation/IRENA_logo.svg" />
+    <meta name="keywords" content="IRENA, International Renewable Energy Agency, renewable energy, renewables, decarbonisation, decarbonizaion, energy transition, energy transformation, solar, wind, geothermal, bioenergy, hydropower, ocean, costs " />
+    <meta name="description" content="The International Renewable Energy Agency (IRENA) is an intergovernmental organisation supporting countries in their transition to a sustainable energy future." />
+<script id="mcjs">!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/58854272bde93aba940164cee/17b1ef59262938e5fb148f7a3.js");</script>
+
+<link rel="manifest" href="/assets/static/site.webmanifest">
+<link rel="mask-icon" href="/assets/static/safari-pinned-tab.svg" color="#dd082b">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+<meta name="msapplication-config" content="/assets/static/browserconfig.json" />
+
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PR8BPS9');</script>
+
+
+<link rel="preload" href="/assets/fonts/Graphik/Graphik-Light.woff2" as="font" crossorigin="anonymous" />
+<link rel="preload" href="/assets/fonts/Graphik/Graphik-Semibold.woff2" as="font" crossorigin="anonymous" />
+<link rel="preload" href="/assets/fonts/Graphik/Graphik-Bold.woff2" as="font" crossorigin="anonymous" />
+
+<link rel="stylesheet" href="/assets/styles/default.css?v=62101904">
+<link rel="stylesheet" href="/assets/styles/print.css?v=62101904" media="print">
+
+
+
+
+
+<script>
+    var IR_APP_CFG = {
+        global: {
+            errorMsg: 'An error occurred. Try again later.'
+        },
+        partials: {
+            search: '/_partials/toolbar-search?partial=1',
+            member: '/_partials/choose-platform?partial=1',
+            notifications: '/_partials/toolbar-notification?partial=1',
+            clipboard: '/_partials/toolbar-clipboard?partial=1'
+        },
+        modules: {
+            Clipboard: {
+                maxToolbarVisibleItems: 20,
+                maxUnloggedStoredItems: 20,
+                maxMsg: 'You have reached the maximum of 20 items in your Clipboard.',
+                apiUrl: '/iapi/clipboardstorage/items',
+                serverError: 'An error occurred. Try again later.'
+            },
+            Sharing: {
+                apiUrl: '/iapi/clipboardstorage',
+                serverError: 'An error occurred. Try again later.'
+            },
+            LoginForm: {
+                apiClipboardUrl: '/iapi/clipboardstorage',
+                serverError: 'An error occurred. Try again later.'
+            },
+            TextTools: {
+                options: [
+                    {
+                        label: 'Share via Twitter',
+                        icon: 'twitter'
+                    }, {
+                        label: 'Copy',
+                        icon: 'copy'
+                    }
+                ]
+            },
+            Toolbar: {
+                onboardingCookieName: 'ir_onboarding_show'
+            },
+            Notifications: {
+                apiUrl: '/iapi/notificationsapi',
+                buforTime: 900000
+            },
+            ProcurementList: {
+                errorMsg: 'An error occurred. Try again later.'
+            },
+            BlogEvent: {
+                time: 60
+            }
+        }
+    };
+</script>
+
+
+
+</head>
+<body class=" ">
+    
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PR8BPS9"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- Header #START -->
+    
+
+
+
+
+
+<header class="m-Header " data-jsmodule="Header">
+    <div class="l-wrapper">
+        <nav class="m-Header__nav">
+            <a class="m-Header__logo" href="/">
+<img src="/-/media/Examples/Irena/Images/Navigation/IRENA_logo.svg?la=en&amp;hash=C68751AAB97C5A6B6714D109A3BAC560" alt="" />            </a>
+            <ul class="m-Header__list" data-header-list="">
+    <li class="" data-header-listitem="">
+        <button class="m-Header__navItem" data-header-button="">ENERGY TRANSITION</button>
+        <div class="m-Header__submenu" data-header-submenu="">
+            <button class="m-Header__close" data-header-close="">
+                <span class="icon" aria-hidden="true">
+                    <svg><use xlink:href="/assets/icons/toolbar.svg#toolbar-close" /></svg>
+                </span>
+            </button>
+            <div class="l-wrapper">
+
+                <div class="Heading Heading--border m-Header__heading">
+                    <h2 class="Heading__text ">
+                        ENERGY TRANSITION
+                    </h2>
+                </div>
+
+                <ul class="m-Header__sublist ">
+                            <li>
+<a href="/Energy-Transition/Outlook" class="m-Header__sublink" >Outlook</a>                            </li>
+                            <li>
+<a href="/Energy-Transition/Partnerships" class="m-Header__sublink" >Partnerships</a>                            </li>
+                            <li>
+<a href="/Energy-Transition/Policy" class="m-Header__sublink" >Policy</a>                            </li>
+                            <li>
+<a href="/Energy-Transition/Technology" class="m-Header__sublink" >Technology</a>                            </li>
+                            <li>
+<a href="/Energy-Transition/Socio-economic-impact" class="m-Header__sublink" title="Scio-economic impact" >Socio-economic impact</a>                            </li>
+                            <li>
+<a href="/Energy-Transition/Country-engagement" class="m-Header__sublink" >Country engagement</a>                            </li>
+                            <li>
+<a href="/Energy-Transition/Project-Facilitation" class="m-Header__sublink" >Project Facilitation</a>                            </li>
+                            <li>
+<a href="/Energy-Transition/Planning" class="m-Header__sublink" >Planning</a>                            </li>
+                            <li>
+<a href="/Energy-Transition/Innovation" class="m-Header__sublink" >Innovation</a>                            </li>
+                            <li>
+<a href="/Energy-Transition/Finance-and-investment" class="m-Header__sublink" title="Finance &amp; Investment" >Finance &amp; Investment</a>                            </li>
+                </ul>
+            </div>
+        </div>
+    </li>
+    <li class="" data-header-listitem="">
+        <button class="m-Header__navItem" data-header-button="">HOW WE WORK</button>
+        <div class="m-Header__submenu" data-header-submenu="">
+            <button class="m-Header__close" data-header-close="">
+                <span class="icon" aria-hidden="true">
+                    <svg><use xlink:href="/assets/icons/toolbar.svg#toolbar-close" /></svg>
+                </span>
+            </button>
+            <div class="l-wrapper">
+                <div class="Heading Heading--border m-Header__heading">
+                    <h2 class="Heading__text ">
+                        HOW WE WORK
+                    </h2>
+                </div>
+
+                <div class="m-Header__subsections">
+    <div class="m-Header__subsection ">
+    <h3 class="m-Header__subheading">Country focus</h3>
+    <div class="m-Header__search">
+        <div class="c-CountrySearch  c-CountrySearch--simple" data-jscomponent="CountrySearch" data-api="/iapi/countrysearch/AllCountries?countriesFolder=33dc8860-6590-4f57-9c88-da215c93eee6" data-variant="country">
+            <div class="c-CountrySearch__wrapper">
+                <form action="/iapi/countrysearch/link" class="c-CountrySearch__form" data-countrysearch-form="">
+                    <div class="c-CountrySearch__selects">
+                        <div class="Select Select--autocomplete">
+                            <div class="Select__container">
+                                <div class="select show-on-desktop" data-select-country="select">
+                                    <div class="select__wrapper">
+                                        <div class="select__button">
+                                            <input name="country" data-select-country="input" type="text" placeholder="Search" class="select__placeholder" autocomplete="off"/>
+                                            
+                                                <button type="submit" class="c-CountrySearch__btn show-on-desktop">
+                                                    <span class="select__search" data-select-country="arrow" role="button"></span>
+                                                </button>
+                                            
+                                            <span class="select__arrow" data-select-country="arrow" role="button"></span>
+                                        </div>
+                                        <div class="select__list" data-select-country="results"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <input type="hidden" name="regionID" data-js="CountrySearchRegionID"/>
+                    <input type="hidden" name="countryID" data-js="CountrySearchCountryID"/>
+                </form>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div class="m-Header__subsection m-Header__subsection--wide">
+    <h3 class="m-Header__subheading">Regional focus</h3>
+    <ul class="m-Header__columnlist">
+                <li>
+<a href="/How-we-work/Africa" class="m-Header__simplelink" title="Africa" >Africa</a>                </li>
+                <li>
+<a href="/How-we-work/Asia-and-Pacific" class="m-Header__simplelink" title="Asia &amp; Pacific" >Asia &amp; Pacific</a>                </li>
+                <li>
+<a href="/How-we-work/Europe" class="m-Header__simplelink" title="Europe" >Europe</a>                </li>
+                <li>
+<a href="/How-we-work/Latin-America-and-Caribbean" class="m-Header__simplelink" title="Latin America and the Caribbean" >Latin America and the Caribbean</a>                </li>
+                <li>
+<a href="/How-we-work/Middle-East-and-North-Africa" class="m-Header__simplelink" title="Middle East &amp; North Africa" >Middle East &amp; North Africa</a>                </li>
+                <li>
+<a href="/How-we-work/North-America" class="m-Header__simplelink" title="North America" >North America</a>                </li>
+    </ul>
+    </div>
+    <div class="m-Header__subsection ">
+<a href="/How-we-work/Collaborative-frameworks" class="m-Header__sublink" title="Collaborative frameworks" >Collaborative frameworks</a>    </div>
+                </div>
+            </div>
+        </div>
+    </li>
+    <li data-header-listitem="">
+<a href="/News" class="m-Header__navItem" >News</a>    </li>
+    <li data-header-listitem="">
+<a href="/Publications" class="m-Header__navItem" title="PUBLICATIONS" >PUBLICATIONS</a>    </li>
+    <li data-header-listitem="">
+<a href="/Education" class="m-Header__navItem" >Education</a>    </li>
+    <li data-header-listitem="">
+<a href="/Data" class="m-Header__navItem" title="Data" >Data</a>    </li>
+    <li data-header-listitem="">
+<a href="/Events?orderBy=Date" class="m-Header__navItem" >Events</a>    </li>
+    <li class="" data-header-listitem="">
+        <button class="m-Header__navItem" data-header-button="">ABOUT</button>
+        <div class="m-Header__submenu" data-header-submenu="">
+            <button class="m-Header__close" data-header-close="">
+                <span class="icon" aria-hidden="true">
+                    <svg><use xlink:href="/assets/icons/toolbar.svg#toolbar-close" /></svg>
+                </span>
+            </button>
+            <div class="l-wrapper">
+
+                <div class="Heading Heading--border m-Header__heading">
+                    <h2 class="Heading__text ">
+                        ABOUT
+                    </h2>
+                </div>
+
+                <ul class="m-Header__sublist m-Header__sublist--4columns">
+                            <li>
+<a href="/About" class="m-Header__sublink" >About IRENA</a>                            </li>
+                            <li>
+<a href="/About/Membership" class="m-Header__sublink" >Membership</a>                            </li>
+                            <li>
+<a href="/Director-General" class="m-Header__sublink" title="Director General" >Director-General</a>                            </li>
+                            <li>
+<a href="/About/Procurement?status=All&amp;orderBy=DeadlineDate" class="m-Header__sublink" title="Procurement" >Procurement</a>                            </li>
+                            <li>
+<a href="/About/Vision-and-mission" class="m-Header__sublink" title="Vision and Mission" >Vision &amp; Mission</a>                            </li>
+                            <li>
+<a href="/About/Official-documents?orderBy=Date" class="m-Header__sublink" >Official documents</a>                            </li>
+                            <li>
+<a href="/About/Senior-Management" class="m-Header__sublink" >Senior Management</a>                            </li>
+                            <li>
+<a href="/About/Employment" class="m-Header__sublink" title="Work with IRENA" >Working at IRENA</a>                            </li>
+                </ul>
+            </div>
+        </div>
+    </li>
+            </ul>
+        </nav>
+    </div>
+    
+
+
+</header>
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Header #END -->
+
+    <main id="main">
+        <aside id="asideToolbar">
+            
+
+<!-- Toolbar #START -->
+<div class="m-Toolbar  " data-jsmodule="Toolbar">
+        <div class="m-Toolbar__tooltip m-Toolbar__tooltip--start-info " data-toolbar-tooltip="visitorInfo">
+            <strong>First time visitor?</strong>
+            Explore our handy tools
+            <div class="m-Toolbar__button-cont" data-js="visitorNagigationSteps">
+                <button class="c-Button c-Button--simple c-Button--small" data-jscomponent="Button" data-js="visitorSkip">
+                    <span class="c-Button__label">Skip</span>
+                </button>
+                <button class="c-Button c-Button--small" data-jscomponent="Button" data-js="visitorNext" data-show-tooltip="search">
+                    <span class="c-Button__label">Next</span>
+                </button>
+            </div>
+        </div>
+    <ul class="m-Toolbar__list">
+        <li class="m-Toolbar__li-menu">
+            <button title="Open menu" data-toolbar-button="menu" class="m-Toolbar__button m-Toolbar__button--menu">
+                <span aria-hidden="true"></span>
+            </button>
+        </li>
+            <li>
+                <button title="Search" data-toolbar-button="search" class="m-Toolbar__button">
+                    <span class="icon" aria-hidden="true">
+                        <svg><use xlink:href="/assets/icons/toolbar.svg#toolbar-magnifier"></use></svg>
+                    </span>
+                </button>
+                <div class="m-Toolbar__tooltip m-Toolbar__tooltip--search" data-toolbar-tooltip="search">
+                    <strong>Search</strong>
+                    Look for information across IRENA.org
+                    <div class="m-Toolbar__button-cont" data-js="visitorNagigationSteps">
+                        <button class="c-Button c-Button--simple c-Button--small" data-jscomponent="Button" data-js="visitorSkip">
+                            <span class="c-Button__label">Skip</span>
+                        </button>
+                        <button class="c-Button c-Button--small" data-jscomponent="Button" data-js="visitorNext" data-show-tooltip="member">
+                            <span class="c-Button__label">Next</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="m-Toolbar__layer m-Toolbar__layer--search" data-toolbar-layer="search">
+                    <button class="m-Toolbar__close" data-toolbar-close="search">
+                        <span class="icon" aria-hidden="true">
+                            <svg><use xlink:href="/assets/icons/toolbar.svg#toolbar-close"></use></svg>
+                        </span>
+                    </button>
+                    <div class="m-Toolbar__container" data-toolbar-container="search">
+                        <!-- Content will be loaded as a partial from CMS -->
+                    </div>
+                    <!-- Loader #START -->
+                    <div class="c-Loader is--hide" data-jscomponent="Loader">
+                        <div class="lds-ring">
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                        </div>
+                    </div>
+                    <!-- Loader #END -->
+                </div>
+            </li>
+                    <li>
+                <button title="Access IRENA platforms" data-toolbar-button="member" class="m-Toolbar__button" data-partial="membersection">
+                    <span class="icon" aria-hidden="true">
+                        <span class="icon" aria-hidden="true">
+                            <svg><use xlink:href="/assets/icons/toolbar.svg#toolbar-person"></use></svg>
+                        </span>
+                    </span>
+                </button>
+                <div class="m-Toolbar__tooltip m-Toolbar__tooltip--member" data-toolbar-tooltip="member">
+                    <strong>REmember</strong>
+                    Log in to the Member section
+                    <div class="m-Toolbar__button-cont" data-js="visitorNagigationSteps">
+                        <button class="c-Button c-Button--simple c-Button--small" data-jscomponent="Button" data-js="visitorSkip">
+                            <span class="c-Button__label">Skip</span>
+                        </button>
+                        <button class="c-Button c-Button--small" data-jscomponent="Button" data-js="visitorNext" data-show-tooltip="notifications">
+                            <span class="c-Button__label">Next</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="m-Toolbar__layer m-Toolbar__layer--member" data-toolbar-layer="member">
+                    <button class="m-Toolbar__close" data-toolbar-close="member">
+                        <span class="icon" aria-hidden="true">
+                            <svg><use xlink:href="/assets/icons/toolbar.svg#toolbar-close"></use></svg>
+                        </span>
+                    </button>
+                    <div class="m-Toolbar__container" data-toolbar-container="member" data-js-partial="partial-content">
+                        <!-- Content will be loaded as a partial from CMS -->
+                    </div>
+                    <!-- Loader #START -->
+                    <div class="c-Loader is--hide" data-jscomponent="Loader">
+                        <div class="lds-ring">
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                        </div>
+                    </div>
+                    <!-- Loader #END -->
+                </div>
+            </li>
+                    <li>
+                <button title="Your notifications" data-toolbar-button="notifications" class="m-Toolbar__button is--selected"
+                        data-api="/iapi/notificationsapi">
+
+                    <span class="icon" aria-hidden="true">
+                        <svg><use xlink:href="/assets/icons/toolbar.svg#toolbar-bell"></use></svg>
+                    </span>
+                </button>
+                <div class="m-Toolbar__tooltip m-Toolbar__tooltip--notifications" data-toolbar-tooltip="notifications">
+                    <strong>Up to date with IRENA</strong>
+                    Get informed about news and updates relevant to your area of interests
+                    <div class="m-Toolbar__button-cont" data-js="visitorNagigationSteps">
+                        <button class="c-Button c-Button--simple c-Button--small" data-jscomponent="Button" data-js="visitorSkip">
+                            <span class="c-Button__label">Skip</span>
+                        </button>
+                        <button class="c-Button c-Button--small" data-jscomponent="Button" data-js="visitorNext" data-show-tooltip="clipboard">
+                            <span class="c-Button__label">Next</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="m-Toolbar__layer m-Toolbar__layer--notifications" data-toolbar-layer="notifications">
+                    <button class="m-Toolbar__close" data-toolbar-close="notifications">
+                        <span class="icon" aria-hidden="true">
+                            <svg><use xlink:href="/assets/icons/toolbar.svg#toolbar-close"></use></svg>
+                        </span>
+                    </button>
+                    <div class="m-Toolbar__container" data-toolbar-container="notifications">
+                        <!-- Content will be loaded as a partial from CMS -->
+                    </div>
+                    <!-- Loader #START -->
+                    <div class="c-Loader is--hide" data-jscomponent="Loader">
+                        <div class="lds-ring">
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                        </div>
+                    </div>
+                    <!-- Loader #END -->
+                </div>
+            </li>
+                    <li>
+                <button title="Go to clipboard" data-toolbar-button="clipboard" class="m-Toolbar__button">
+                    <span class="icon" aria-hidden="true">
+                        <svg><use xlink:href="/assets/icons/toolbar.svg#toolbar-folder"></use></svg>
+                    </span>
+                </button>
+                <div class="m-Toolbar__tooltip m-Toolbar__tooltip--clipboard" data-toolbar-tooltip="clipboard">
+                    <strong>Clipboard</strong>
+                    Here you can find interests items you have saved by exploring IRENA.org
+                    <div class="m-Toolbar__button-cont" data-js="visitorNagigationSteps">
+                        <button class="c-Button c-Button--small" data-jscomponent="Button" data-js="visitorSkip">
+                            <span class="c-Button__label">Close</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="m-Toolbar__layer m-Toolbar__layer--clipboard" data-toolbar-layer="clipboard">
+                    <button class="m-Toolbar__close" data-toolbar-close="clipboard">
+                        <span class="icon" aria-hidden="true">
+                            <svg><use xlink:href="/assets/icons/toolbar.svg#toolbar-close"></use></svg>
+                        </span>
+                    </button>
+                    <div class="m-Toolbar__container" data-toolbar-container="clipboard">
+                        <!-- Content will be loaded as a partial from CMS -->
+                    </div>
+                    <!-- Loader #START -->
+                    <div class="c-Loader is--hide" data-jscomponent="Loader">
+                        <div class="lds-ring">
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                        </div>
+                    </div>
+                    <!-- Loader #END -->
+                </div>
+            </li>
+    </ul>
+</div>
+
+        </aside>
+<!-- Breaking News Section Start -->
+<!-- Breaking News Section End -->
+
+        <style>
+
+.marquee {
+      display: flex;
+      align-items: center; /* Vertically center the text */
+      width: 100%;
+      height: 40px;
+      overflow: hidden;
+      background-color: #00203e; 
+      white-space: nowrap;
+      color: #fff;      
+    }
+
+    .marquee-text {
+      display: inline-block;
+      padding-left: 25%;
+      animation: marquee 40s linear infinite;      
+      font-size:20px;
+    }
+
+ .marquee-text a{
+                color: #fff!important;            
+    }
+
+
+    @keyframes marquee {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }        
+        </style>
+
+
+<div class="marquee">
+    <div class="marquee-text"><b><a href="https://www.irena.org/Energy-Transition/Outlook/Tracking-progress" target="_blank">Tracking Progress: Explore Energy Transition Indicators and Progress to #3xRenewables by 2030</a></b> || <b><a href="https://www.irena.org/3xrenewables" target="_blank">Support our #3xRenewables for the planet and its people campaign</a></b></div>
+  </div>
+
+
+
+<section id="m15671bcf4de04b8f9952008705174c19" class="l-section l-section--fluid ">
+        <div class="l-section__placeholder">
+            
+
+<div class="m-NewsCarousel resetMarginBottom " data-jsmodule="NewsCarousel" data-bgduration="5" >
+    <div class="m-NewsCarousel__bgs" data-newscarousel-bg="">
+
+            <div class="m-NewsCarousel__bg">
+                <picture><source media="(min-width: 2540px)" srcset="/-/media/Examples/Irena/Images/BasicContent/NewsCarousel/NewsCarouselBg22x.jpg?w=3200&amp;h=1470&amp;as=1&amp;cc=1&amp;hash=2B8AB69F78B743DC9787EBF9C1BEDB29" /><source media="(min-width: 1260px), (min-width: 1024px) and (orientation: landscape)" srcset="/-/media/Examples/Irena/Images/BasicContent/NewsCarousel/NewsCarouselBg22x.jpg?w=1600&amp;h=735&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=B6D678A63A9025679115F9CC9C947BFE 1x, /-/media/Examples/Irena/Images/BasicContent/NewsCarousel/NewsCarouselBg22x.jpg?w=3200&amp;h=1470&amp;as=1&amp;cc=1&amp;hash=2B8AB69F78B743DC9787EBF9C1BEDB29 2x" /><source srcset="/-/media/Examples/Irena/Images/BasicContent/NewsCarousel/NewsCarouselMobileBg22x.jpg?w=375&amp;h=622&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=248001FAC1CA7C3248C0B58EDA37E7AC 1x, /-/media/Examples/Irena/Images/BasicContent/NewsCarousel/NewsCarouselMobileBg22x.jpg?w=750&amp;h=1244&amp;as=1&amp;cc=1&amp;hash=A69397AEE7AD7D0442E2BBA7B443CE6E 2x" /><img alt="" class="m-NewsCarousel__bgImg" loading="lazy" src="/-/media/Examples/Irena/Images/BasicContent/NewsCarousel/NewsCarouselBg22x.jpg?w=533&amp;h=245&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=3D0149F17EA2DCB772E219037E593121" /></picture>
+            </div>
+            <div class="m-NewsCarousel__bg">
+                <picture><source media="(min-width: 2540px)" srcset="/-/media/Examples/Irena/Images/BasicContent/NewsCarousel/NewsCarouselBg2x.jpg?w=3200&amp;h=1470&amp;as=1&amp;cc=1&amp;hash=36587E79F14D83DF96F279DFF33DD84A" /><source media="(min-width: 1260px), (min-width: 1024px) and (orientation: landscape)" srcset="/-/media/Examples/Irena/Images/BasicContent/NewsCarousel/NewsCarouselBg2x.jpg?w=1600&amp;h=735&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=D326BB314D447C23585AA938ACF8D560 1x, /-/media/Examples/Irena/Images/BasicContent/NewsCarousel/NewsCarouselBg2x.jpg?w=3200&amp;h=1470&amp;as=1&amp;cc=1&amp;hash=36587E79F14D83DF96F279DFF33DD84A 2x" /><source srcset="/-/media/Examples/Irena/Images/BasicContent/NewsCarousel/NewsCarouselMobileBg2x.jpg?w=375&amp;h=622&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=97784AFC221A9856AC7DF7D9E80F777B 1x, /-/media/Examples/Irena/Images/BasicContent/NewsCarousel/NewsCarouselMobileBg2x.jpg?w=750&amp;h=1244&amp;as=1&amp;cc=1&amp;hash=30D9A657AF742BE2CFF725F1192B31B8 2x" /><img alt="" class="m-NewsCarousel__bgImg" loading="lazy" src="/-/media/Examples/Irena/Images/BasicContent/NewsCarousel/NewsCarouselBg2x.jpg?w=533&amp;h=245&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=0B85CA9F71274F64C6C6E950235DEF86" /></picture>
+            </div>
+    </div>
+
+    <div class="m-NewsCarousel__wrapper l-wrapper">
+        <div class="m-NewsCarousel__swiper swiper-container" data-newscarousel-swiper="" data-newsduration="55" data-autoplay="true" data-personalisation="data-personalisation">
+            <div class="swiper-wrapper">
+                
+
+
+
+<div class="m-NewsCarousel__slide swiper-slide" data-id="3bed76bee91b48d2ad9374dfa260983d">
+    <div class="m-NewsCarousel__content">
+        <div class="m-NewsCarousel__item">
+                <div class="m-NewsCarousel__itemImgCont">
+                            <picture>
+                                <source srcset="/-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Banner-Image.jpg?w=2160&amp;h=1128&amp;bc=ffffff&amp;cc=1&amp;hash=1DF61AF9DC6DA45BEAA4F7E9F78E9CD7 2160w,/-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Banner-Image.jpg?w=1080&amp;h=564&amp;bc=ffffff&amp;cc=1&amp;hash=7D7B4CE7A091C2ABEF3C7E49207007DD 1080w,/-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Banner-Image.jpg?w=540&amp;h=282&amp;bc=ffffff&amp;cc=1&amp;hash=5F17541E993B1E3434C4BE98049A16D1 540w,/-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Banner-Image.jpg?w=270&amp;h=141&amp;bc=ffffff&amp;cc=1&amp;hash=3271EF6CE2306E71D14837B6EEF7F8CB 270w" sizes="(min-width: 2540px) 1080w, (min-width: 1260px) 540w, (min-width: 368px) 270w, calc(100vw - 9.6rem)">
+                                <img loading=lazy src="/-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Banner-Image.jpg?w=270&amp;h=141&amp;bc=ffffff&amp;cc=1&amp;hash=3271EF6CE2306E71D14837B6EEF7F8CB" alt="" width="270" height="141" class="m-NewsCarousel__itemImg" data-anchorlike="/News/pressreleases/2025/Sep/29th-IRENA-Council-to-Advance-Global-Dialogue-on-Energy-Security-and-Supply-Chains">
+                            </picture>
+                </div>
+            <div class="m-NewsCarousel__itemInfo">
+                <p class="m-NewsCarousel__itemSup">Press release</p>
+<a href="/News/pressreleases/2025/Sep/29th-IRENA-Council-to-Advance-Global-Dialogue-on-Energy-Security-and-Supply-Chains" class="m-NewsCarousel__itemMain m-NewsCarousel__itemMain--fontVariant1" rel="noopener noreferrer" target="_blank" >29th IRENA Council to Advance Global Dialogue on Energy Security and Supply Chains</a>                <span data-anchorlike="/News/pressreleases/2025/Sep/29th-IRENA-Council-to-Advance-Global-Dialogue-on-Energy-Security-and-Supply-Chains" class="m-NewsCarousel__itemTxt">Read more</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="m-NewsCarousel__slide swiper-slide" data-id="8269e492161043568044d8415b57d7e1">
+    <div class="m-NewsCarousel__content">
+        <div class="m-NewsCarousel__item">
+                <div class="m-NewsCarousel__itemImgCont">
+                            <picture>
+                                <source srcset="/-/media/Images/IRENA/Agency/Press-Release/2025/Jul/Cost-Report-PRL-Banner-Image.png?w=2160&amp;h=1128&amp;bc=ffffff&amp;cc=1&amp;hash=10CCEA74D2A43872E2EB185317120225 2160w,/-/media/Images/IRENA/Agency/Press-Release/2025/Jul/Cost-Report-PRL-Banner-Image.png?w=1080&amp;h=564&amp;bc=ffffff&amp;cc=1&amp;hash=322F5D6537E8575743AE5B8496D361ED 1080w,/-/media/Images/IRENA/Agency/Press-Release/2025/Jul/Cost-Report-PRL-Banner-Image.png?w=540&amp;h=282&amp;bc=ffffff&amp;cc=1&amp;hash=7C849B5679835CDF4CA4C9E452AB754B 540w,/-/media/Images/IRENA/Agency/Press-Release/2025/Jul/Cost-Report-PRL-Banner-Image.png?w=270&amp;h=141&amp;bc=ffffff&amp;cc=1&amp;hash=4DFEBDD42DAAF5A93AC8D85155BA8DD6 270w" sizes="(min-width: 2540px) 1080w, (min-width: 1260px) 540w, (min-width: 368px) 270w, calc(100vw - 9.6rem)">
+                                <img loading=lazy src="/-/media/Images/IRENA/Agency/Press-Release/2025/Jul/Cost-Report-PRL-Banner-Image.png?w=270&amp;h=141&amp;bc=ffffff&amp;cc=1&amp;hash=4DFEBDD42DAAF5A93AC8D85155BA8DD6" alt="" width="270" height="141" class="m-NewsCarousel__itemImg" data-anchorlike="/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives">
+                            </picture>
+                </div>
+            <div class="m-NewsCarousel__itemInfo">
+                <p class="m-NewsCarousel__itemSup">Press release</p>
+<a href="/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives" class="m-NewsCarousel__itemMain m-NewsCarousel__itemMain--fontVariant1" rel="noopener noreferrer" target="_blank" >91% of New Renewable Projects Now Cheaper Than Fossil Fuels Alternatives</a>                <span data-anchorlike="/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives" class="m-NewsCarousel__itemTxt">Read more</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="m-NewsCarousel__slide swiper-slide" data-id="a3ab5c61fad74a9c9be4b71ecbc557f4">
+    <div class="m-NewsCarousel__content">
+        <div class="m-NewsCarousel__item">
+                <div class="m-NewsCarousel__itemImgCont">
+                            <picture>
+                                <source srcset="/-/media/Images/IRENA/Agency/Press-Release/2025/Jul/Capacity-in-2024-banner.jpg?w=2160&amp;h=1128&amp;bc=ffffff&amp;cc=1&amp;hash=4545B91F2F278D5EFFA273F55C9D478F 2160w,/-/media/Images/IRENA/Agency/Press-Release/2025/Jul/Capacity-in-2024-banner.jpg?w=1080&amp;h=564&amp;bc=ffffff&amp;cc=1&amp;hash=F60609FE616A95C056057746AEA88DB3 1080w,/-/media/Images/IRENA/Agency/Press-Release/2025/Jul/Capacity-in-2024-banner.jpg?w=540&amp;h=282&amp;bc=ffffff&amp;cc=1&amp;hash=C8008DC31F29FFFBD0324B89E30B5990 540w,/-/media/Images/IRENA/Agency/Press-Release/2025/Jul/Capacity-in-2024-banner.jpg?w=270&amp;h=141&amp;bc=ffffff&amp;cc=1&amp;hash=CE8D3D7E8CAA1ED89FC5982C218881A7 270w" sizes="(min-width: 2540px) 1080w, (min-width: 1260px) 540w, (min-width: 368px) 270w, calc(100vw - 9.6rem)">
+                                <img loading=lazy src="/-/media/Images/IRENA/Agency/Press-Release/2025/Jul/Capacity-in-2024-banner.jpg?w=270&amp;h=141&amp;bc=ffffff&amp;cc=1&amp;hash=CE8D3D7E8CAA1ED89FC5982C218881A7" alt="" width="270" height="141" class="m-NewsCarousel__itemImg" data-anchorlike="/News/pressreleases/2025/Jul/Renewables-Boom-Highlights-Growing-Regional-Divide">
+                            </picture>
+                </div>
+            <div class="m-NewsCarousel__itemInfo">
+                <p class="m-NewsCarousel__itemSup">Press release</p>
+<a href="/News/pressreleases/2025/Jul/Renewables-Boom-Highlights-Growing-Regional-Divide" class="m-NewsCarousel__itemMain m-NewsCarousel__itemMain--fontVariant1" target="|Custom" >Renewables Boom Highlights Growing Regional Divide</a>                <span data-anchorlike="/News/pressreleases/2025/Jul/Renewables-Boom-Highlights-Growing-Regional-Divide" class="m-NewsCarousel__itemTxt">Read more</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="m-NewsCarousel__slide swiper-slide" data-id="7189efc6ff98419e9ab219020b41e900">
+    <div class="m-NewsCarousel__content">
+        <div class="m-NewsCarousel__item">
+                <div class="m-NewsCarousel__itemImgCont">
+                            <picture>
+                                <source srcset="/-/media/Irena/Images/Home/Top-Slider/IRENA-building.jpg?w=2160&amp;h=1128&amp;bc=ffffff&amp;cc=1&amp;hash=4CBA3E19012987BC8C7021011B4DC42B 2160w,/-/media/Irena/Images/Home/Top-Slider/IRENA-building.jpg?w=1080&amp;h=564&amp;bc=ffffff&amp;cc=1&amp;hash=F989549AB2C51D9C37169746AF9E52E1 1080w,/-/media/Irena/Images/Home/Top-Slider/IRENA-building.jpg?w=540&amp;h=282&amp;bc=ffffff&amp;cc=1&amp;hash=E9701D6FE272C7A62B3DBF9E5A3803AD 540w,/-/media/Irena/Images/Home/Top-Slider/IRENA-building.jpg?w=270&amp;h=141&amp;bc=ffffff&amp;cc=1&amp;hash=1162F10B4B950A8291E028F531D06D6F 270w" sizes="(min-width: 2540px) 1080w, (min-width: 1260px) 540w, (min-width: 368px) 270w, calc(100vw - 9.6rem)">
+                                <img loading=lazy src="/-/media/Irena/Images/Home/Top-Slider/IRENA-building.jpg?w=270&amp;h=141&amp;bc=ffffff&amp;cc=1&amp;hash=1162F10B4B950A8291E028F531D06D6F" alt="" width="270" height="141" class="m-NewsCarousel__itemImg" data-anchorlike="/About/Membership">
+                            </picture>
+                </div>
+            <div class="m-NewsCarousel__itemInfo">
+                <p class="m-NewsCarousel__itemSup">Mission</p>
+<a href="/About/Membership" class="m-NewsCarousel__itemMain m-NewsCarousel__itemMain--fontVariant1" target="|Custom" >Supporting Countries in Their Transition to a Sustainable Future</a>                <span data-anchorlike="/About/Membership" class="m-NewsCarousel__itemTxt">Membership</span>
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+
+            <div class="m-NewsCarousel__nav swiper-navigation is--hide" data-newscarousel-nav="">
+                <button class="icon m-NewsCarousel__navBtn icon--swiper swiper-button-prev">
+                    <svg>
+                        <use xlink:href="/assets/icons/arrows.svg#arrows-swiper"/>
+                    </svg>
+                </button>
+                <button class="icon m-NewsCarousel__navBtn icon--swiper swiper-button-next">
+                    <svg>
+                        <use xlink:href="/assets/icons/arrows.svg#arrows-swiper"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <div class="m-NewsCarousel__thumbs">
+            <span class="m-NewsCarousel__progr" data-newscarousel-progressbar="">
+                <span class=""></span>
+                <span class=""></span>
+                <span class=""></span>
+                <span class=""></span>
+            </span>
+                <div class="m-NewsCarousel__thumb" data-id="3bed76bee91b48d2ad9374dfa260983d" >
+                    <button class="m-NewsCarousel__thumbBtn" data-newscarousel-thumb="" >
+                        <span class="m-NewsCarousel__thumbInfo  m-NewsCarousel__thumbInfo--noMgLeft ">
+                            <span class="m-NewsCarousel__thumbSup  m-NewsCarousel__thumbSup--fontBg ">Press release</span>
+                            <span class="m-NewsCarousel__thumbMain  m-NewsCarousel__thumbMain--fontBg ">29th IRENA Council to Advance Global Dialogue on Energy Security and Supply Chains</span>
+                        </span>
+                    </button>
+                </div>                                                      
+                <div class="m-NewsCarousel__thumb" data-id="8269e492161043568044d8415b57d7e1" >
+                    <button class="m-NewsCarousel__thumbBtn" data-newscarousel-thumb="" >
+                        <span class="m-NewsCarousel__thumbInfo  m-NewsCarousel__thumbInfo--noMgLeft ">
+                            <span class="m-NewsCarousel__thumbSup  m-NewsCarousel__thumbSup--fontBg ">Press release</span>
+                            <span class="m-NewsCarousel__thumbMain  m-NewsCarousel__thumbMain--fontBg ">91% of New Renewable Projects Now Cheaper Than Fossil Fuels Alternatives</span>
+                        </span>
+                    </button>
+                </div>                                                      
+                <div class="m-NewsCarousel__thumb" data-id="a3ab5c61fad74a9c9be4b71ecbc557f4" >
+                    <button class="m-NewsCarousel__thumbBtn" data-newscarousel-thumb="" >
+                        <span class="m-NewsCarousel__thumbInfo  m-NewsCarousel__thumbInfo--noMgLeft ">
+                            <span class="m-NewsCarousel__thumbSup  m-NewsCarousel__thumbSup--fontBg ">Press release</span>
+                            <span class="m-NewsCarousel__thumbMain  m-NewsCarousel__thumbMain--fontBg ">Renewables Boom Highlights Growing Regional Divide</span>
+                        </span>
+                    </button>
+                </div>                                                      
+                <div class="m-NewsCarousel__thumb" data-id="7189efc6ff98419e9ab219020b41e900" >
+                    <button class="m-NewsCarousel__thumbBtn" data-newscarousel-thumb="" >
+                        <span class="m-NewsCarousel__thumbInfo  m-NewsCarousel__thumbInfo--noMgLeft ">
+                            <span class="m-NewsCarousel__thumbSup  m-NewsCarousel__thumbSup--fontBg ">Mission</span>
+                            <span class="m-NewsCarousel__thumbMain  m-NewsCarousel__thumbMain--fontBg ">Supporting Countries in Their Transition to a Sustainable Future</span>
+                        </span>
+                    </button>
+                </div>                                                      
+        </div>
+    </div>
+</div>
+
+
+
+
+<div class="m-Mission colorBg--3 is--expanded  is--active" data-jsmodule="Mission">
+    <button class="m-Mission__button" data-togglecontent-button="">
+        <span class="m-Mission__buttonLabel Link" data-togglecontent-label-opentext="" data-togglecontent-label-closetext="See Our Mission"></span>
+    </button>
+        <div class="m-Mission__members">
+            <strong class="m-Mission__amount">170</strong>
+            <span class="m-Mission__text">Members
+<br />
+<span style="font-size: 8px;">(169 Countries &amp;&nbsp;The EU)</span></span>
+        </div>
+    <div class="m-Mission__content" data-togglecontent-content="">
+        <div class="m-Mission__inner" data-togglecontent-inner="">
+            <div class="l-wrapper">
+                <div class="m-Mission__bg">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Irena/Modules-Content/Our-Mission/map2x.png?w=1674&amp;h=705&amp;as=1&amp;cc=1&amp;hash=DFF6F4C859C3C5AB4CBCDF9F4364B3A1" /><source srcset="/-/media/Irena/Modules-Content/Our-Mission/map2x.png?w=837&amp;h=352&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=9E989BAD19BBB77978C0C2C1FEB9F0F7 1x, /-/media/Irena/Modules-Content/Our-Mission/map2x.png?w=1674&amp;h=705&amp;as=1&amp;cc=1&amp;hash=DFF6F4C859C3C5AB4CBCDF9F4364B3A1 2x" /><img alt="Map of The World" class="m-Mission__bgImg" loading="lazy" src="/-/media/Irena/Modules-Content/Our-Mission/map2x.png?w=279&amp;h=117&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=096F64180BBAE678BCFF645DFA7D9D4D" /></picture>                </div>
+                <div class="m-Mission__container">
+                    <p class="m-Mission__label">Our Mission</p>
+
+                    <div class="Heading Heading--noMargin m-Mission__heading">
+<h2 class="Heading__text">
+Supporting <strong>countries worldwide</strong> in their transition to a sustainable energy future
+</h2>                    </div>
+                    <a href="/About/Vision-and-mission" class="m-Mission__link Link" target="|Custom" title="Read about us" >Read about us</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        </div>
+</section>
+
+<section id="mcb4abbaa99714b74ac296e0c94d59c8b" class="l-section l-section--container ">
+    <div class="l-section__placeholder">
+
+
+
+<div id="mf94f8470a46d4431aeeb7285a13c588e" class="m-LatestNews" data-jsmodule="LatestNews" data-horizontaltabs="">
+
+    <div class="Heading m-LatestNews__heading">
+        <h2 class="Heading__text h3">
+            Latest news
+        </h2>
+        
+        <div class="c-Filters m-LatestNews__tabs" data-jscomponent="Filters">
+            <ul class="c-Filters__list" role="tablist">
+                <li>
+                    <button class="c-Filters__button is--active" id="btn-mf94f8470a46d4431aeeb7285a13c588e-tab1" aria-controls=mf94f8470a46d4431aeeb7285a13c588e-tab1 role=tab aria-selected="true">
+                        All users
+                    </button>
+                </li>
+                <li>
+                    <button class="c-Filters__button " id="btn-mf94f8470a46d4431aeeb7285a13c588e-tab2" aria-controls=mf94f8470a46d4431aeeb7285a13c588e-tab2 role=tab aria-selected="false">
+                        Members
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <a href="/News" class="Heading__link show-on-desktop" title="Browse all news" >Browse all news</a>
+    </div>
+
+    <section class="m-LatestNews__tabpanel is--active" id="mf94f8470a46d4431aeeb7285a13c588e-tab1" role="tabpanel" aria-labelledby="btn-mf94f8470a46d4431aeeb7285a13c588e-tab1">
+        <div class="m-LatestNews__left ">
+            
+<ul class="m-LatestNews__list">
+    
+        <li>
+                    <div class="c-BoxRelatedContentItem " data-jscomponent="BoxRelatedContentItem">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Tile-Image.jpg?w=1300&amp;h=742&amp;as=1&amp;cc=1&amp;hash=5F7825FC11B51A731315B82C650EEE16" /><source srcset="/-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Tile-Image.jpg?w=650&amp;h=371&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=848BF54D2E702F360E021D7BCF607578 1x, /-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Tile-Image.jpg?w=1300&amp;h=742&amp;as=1&amp;cc=1&amp;hash=5F7825FC11B51A731315B82C650EEE16 2x" /><img alt="" class="c-BoxRelatedContentItem__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Tile-Image.jpg?w=216&amp;h=123&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=BB0FC1E8C6CDF2AE70650751F67F5566" /></picture>            <div class="c-BoxRelatedContentItem__content">
+                <a class="c-BoxRelatedContentItem__heading" href="/News/pressreleases/2025/Sep/29th-IRENA-Council-to-Advance-Global-Dialogue-on-Energy-Security-and-Supply-Chains">
+                    <div class="Heading ">
+                        <h3 class="Heading__text ">
+                            29th IRENA Council to Advance Global Dialogue on Energy Security and Supply Chains
+                        </h3>
+                    </div>
+                </a>
+                <div class="c-BoxRelatedContentItem__info">
+                        <time class="c-BoxRelatedContentItem__date" datetime="2025-09-10">10 September 2025</time>
+                                            <a href="/Search?contentType=8632933e-7fb6-4dbe-8407-fe1354cdc20d&amp;orderBy=Date">Press Releases</a>
+                </div>
+                    <div class="c-BoxRelatedContentItem__description">
+                        <p><p>The 29th meeting of the International Renewable Energy Agency (IRENA) Council will open tomorrow, 11 September, in Abu Dhabi</p>
+<p>&nbsp;</p></p>
+                    </div>
+            </div>
+        </div>
+
+        </li>
+        <li>
+                    <div class="c-BoxRelatedContentItem " data-jscomponent="BoxRelatedContentItem">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Article/2025/Sep/Offshore-Wind-Article-Banner.jpg?w=1300&amp;h=742&amp;as=1&amp;cc=1&amp;hash=8C5C102B25F8DA89280349ECA4CCBF59" /><source srcset="/-/media/Images/IRENA/Agency/Article/2025/Sep/Offshore-Wind-Article-Banner.jpg?w=650&amp;h=371&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=4B2C36684B25010C3F76ED357C7269C6 1x, /-/media/Images/IRENA/Agency/Article/2025/Sep/Offshore-Wind-Article-Banner.jpg?w=1300&amp;h=742&amp;as=1&amp;cc=1&amp;hash=8C5C102B25F8DA89280349ECA4CCBF59 2x" /><img alt="" class="c-BoxRelatedContentItem__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Article/2025/Sep/Offshore-Wind-Article-Banner.jpg?w=216&amp;h=123&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=C2E5A96B18878B219E59A9D7F10007CB" /></picture>            <div class="c-BoxRelatedContentItem__content">
+                <a class="c-BoxRelatedContentItem__heading" href="/News/articles/2025/Sep/Offshore-Wind-From-83-GW-Today-to-2000-GW-by-2050">
+                    <div class="Heading ">
+                        <h3 class="Heading__text ">
+                            Offshore Wind: From 83 GW Today to 2,000 GW by 2050
+                        </h3>
+                    </div>
+                </a>
+                <div class="c-BoxRelatedContentItem__info">
+                        <time class="c-BoxRelatedContentItem__date" datetime="2025-09-09">9 September 2025</time>
+                                            <a href="/search?contentType=922d770c-a4e6-4222-9483-3011736e2380&amp;orderBy=Date">Articles</a>
+                </div>
+                    <div class="c-BoxRelatedContentItem__description">
+                        <p><p>Offshore wind energy systems offer global power grids significant opportunities for large-scale renewable energy expansion through mature, cost-competitive technologies supported by AI and international partnerships, to reach the ambitious target of 2,000 GW capacity by 2050.</p></p>
+                    </div>
+            </div>
+        </div>
+
+        </li>
+        <li>
+                    <div class="c-BoxRelatedContentItem " data-jscomponent="BoxRelatedContentItem">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Blog/2025/Sep/Six-Principles-to-Ensure-the-Energy-Transition-Is-in-Harmony-with-Nature-Banner-Image.jpg?w=1300&amp;h=742&amp;as=1&amp;cc=1&amp;hash=12C403522CE1D3DE3F382DE0905802C8" /><source srcset="/-/media/Images/IRENA/Agency/Blog/2025/Sep/Six-Principles-to-Ensure-the-Energy-Transition-Is-in-Harmony-with-Nature-Banner-Image.jpg?w=650&amp;h=371&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=9000716C2AB89C9733001C94BDD82D3C 1x, /-/media/Images/IRENA/Agency/Blog/2025/Sep/Six-Principles-to-Ensure-the-Energy-Transition-Is-in-Harmony-with-Nature-Banner-Image.jpg?w=1300&amp;h=742&amp;as=1&amp;cc=1&amp;hash=12C403522CE1D3DE3F382DE0905802C8 2x" /><img alt="" class="c-BoxRelatedContentItem__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Blog/2025/Sep/Six-Principles-to-Ensure-the-Energy-Transition-Is-in-Harmony-with-Nature-Banner-Image.jpg?w=216&amp;h=123&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=5FC5AE6826990CDBB6DA9A18A2C93F75" /></picture>            <div class="c-BoxRelatedContentItem__content">
+                <a class="c-BoxRelatedContentItem__heading" href="/News/expertinsights/2025/Sep/Six-Principles-to-Ensure-the-Energy-Transition-Is-in-Harmony-with-Nature">
+                    <div class="Heading ">
+                        <h3 class="Heading__text ">
+                            Six Principles to Ensure the Energy Transition Is in Harmony with Nature
+                        </h3>
+                    </div>
+                </a>
+                <div class="c-BoxRelatedContentItem__info">
+                        <time class="c-BoxRelatedContentItem__date" datetime="2025-09-03">3 September 2025</time>
+                                            <a href="/Search?contentType=5debe3b0-18bd-4d1d-968f-280c0d7db194&amp;orderBy=Date">Expert Insights</a>
+                </div>
+                    <div class="c-BoxRelatedContentItem__description">
+                        <p><p>Six principles, built on existing good practices and guidelines, can be used to guide nature-positive siting and permitting of solar, wind, and grid infrastructure</p>
+<p>&nbsp;</p></p>
+                    </div>
+            </div>
+        </div>
+
+        </li>
+</ul>
+        </div>
+        <div class="m-LatestNews__right ">
+            
+    <div class="m-HighlightedPublication  m-HighlightedPublication--narrow">
+            <div class="m-HighlightedPublication__item m-HighlightedPublication--dark">
+        <div class="m-HighlightedPublication__container"> 
+            <div class="m-HighlightedPublication__image">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Publication/2024/Oct/Tripling-2024-report-cover.jpg?w=482&amp;h=682&amp;as=1&amp;cc=1&amp;hash=BCD32359A71B18FE5D4862B612C0BFD7" /><source srcset="/-/media/Images/IRENA/Agency/Publication/2024/Oct/Tripling-2024-report-cover.jpg?w=241&amp;h=341&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=6D31B8A7F7002069CDC584613EAA1597 1x, /-/media/Images/IRENA/Agency/Publication/2024/Oct/Tripling-2024-report-cover.jpg?w=482&amp;h=682&amp;as=1&amp;cc=1&amp;hash=BCD32359A71B18FE5D4862B612C0BFD7 2x" /><img alt="" loading="lazy" src="/-/media/Images/IRENA/Agency/Publication/2024/Oct/Tripling-2024-report-cover.jpg?w=80&amp;h=113&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=5C7CDE1C8CB0D9BEEF5BC16DCF2331EC" /></picture>            </div>
+            <div class="m-HighlightedPublication__content">
+                <span class="m-HighlightedPublication__label">Focus on</span>
+                <div class="Heading ">
+<a href="/Publications/2024/Oct/UAE-Consensus-2030-tripling-renewables-doubling-efficiency" class="" target="|Custom" >                        <h2 class="Heading__text ">
+                            Delivering on the UAE Consensus: Tracking progress toward tripling renewable energy capacity and doubling energy efficiency by 2030
+                        </h2>
+</a>                </div>
+                <div class="m-HighlightedPublication__text"><p></p></div>
+                <a href="/Publications/2024/Oct/UAE-Consensus-2030-tripling-renewables-doubling-efficiency" class="m-HighlightedPublication__linktext" target="|Custom" >Read more</a>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+
+
+
+<div class="m-AdditionalLinks ">
+    <div class="Heading m-AdditionalLinks__heading">
+        <h3 class="Heading__text ">
+            See also
+        </h3>
+    </div>
+    <ul class="m-AdditionalLinks__list">
+            <li>
+                <a href="/Search?contentType=8632933e-7fb6-4dbe-8407-fe1354cdc20d&amp;orderBy=Date" class="Link m-AdditionalLinks__link" title="#press releases" >#press releases</a>
+            </li>
+                    <li>
+                <a href="/Search?contentType=922d770c-a4e6-4222-9483-3011736e2380&amp;orderBy=Date" class="Link m-AdditionalLinks__link" title="#articles" >#articles</a>
+            </li>
+                    <li>
+                <a href="/Search?contentType=5debe3b0-18bd-4d1d-968f-280c0d7db194&amp;orderBy=Date" class="Link m-AdditionalLinks__link" title="#expert insights" >#expert insights</a>
+            </li>
+                    </ul>
+</div>
+        </div>
+    </section>
+
+    <section class="m-LatestNews__tabpanel " style="" id="mf94f8470a46d4431aeeb7285a13c588e-tab2" role="tabpanel" aria-labelledby="btn-mf94f8470a46d4431aeeb7285a13c588e-tab2">
+        <div class="m-LatestNews__left  m-LatestNews__left--halfWidth ">
+            
+<ul class="m-LatestNews__list">
+    
+        <li>
+                    <div class="c-BoxRelatedContentItem " data-jscomponent="BoxRelatedContentItem">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Tile-Image.jpg?w=1300&amp;h=742&amp;as=1&amp;cc=1&amp;hash=5F7825FC11B51A731315B82C650EEE16" /><source srcset="/-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Tile-Image.jpg?w=650&amp;h=371&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=848BF54D2E702F360E021D7BCF607578 1x, /-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Tile-Image.jpg?w=1300&amp;h=742&amp;as=1&amp;cc=1&amp;hash=5F7825FC11B51A731315B82C650EEE16 2x" /><img alt="" class="c-BoxRelatedContentItem__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Press-Release/2025/Sep/29-Council-PRL-Tile-Image.jpg?w=216&amp;h=123&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=BB0FC1E8C6CDF2AE70650751F67F5566" /></picture>            <div class="c-BoxRelatedContentItem__content">
+                <a class="c-BoxRelatedContentItem__heading" href="/News/pressreleases/2025/Sep/29th-IRENA-Council-to-Advance-Global-Dialogue-on-Energy-Security-and-Supply-Chains">
+                    <div class="Heading ">
+                        <h3 class="Heading__text ">
+                            29th IRENA Council to Advance Global Dialogue on Energy Security and Supply Chains
+                        </h3>
+                    </div>
+                </a>
+                <div class="c-BoxRelatedContentItem__info">
+                        <time class="c-BoxRelatedContentItem__date" datetime="2025-09-10">10 September 2025</time>
+                                            <a href="/Search?contentType=8632933e-7fb6-4dbe-8407-fe1354cdc20d&amp;orderBy=Date">Press Releases</a>
+                </div>
+                    <div class="c-BoxRelatedContentItem__description">
+                        <p><p>The 29th meeting of the International Renewable Energy Agency (IRENA) Council will open tomorrow, 11 September, in Abu Dhabi</p>
+<p>&nbsp;</p></p>
+                    </div>
+            </div>
+        </div>
+
+        </li>
+</ul>
+        </div>
+        <div class="m-LatestNews__right  m-LatestNews__right--halfWidth m-LatestNews__right--news-structure ">
+            <ul class="m-LatestNews__list  m-LatestNews__list--gridTwoCols ">
+    <li>
+        
+<div class="c-BoxRelatedContentItem  c-BoxRelatedContentItem--bgPict" data-jscomponent="BoxRelatedContentItem">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Irena/Images/Home/News/Indonesia-tile.JPG?w=602&amp;h=738&amp;as=1&amp;cc=1&amp;hash=0095C00B4299F432FFB461FE5773663C" /><source srcset="/-/media/Irena/Images/Home/News/Indonesia-tile.JPG?w=301&amp;h=369&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=D4460ED07F6154522A3FA9E5EB58C12D 1x, /-/media/Irena/Images/Home/News/Indonesia-tile.JPG?w=602&amp;h=738&amp;as=1&amp;cc=1&amp;hash=0095C00B4299F432FFB461FE5773663C 2x" /><img alt="" class="c-BoxRelatedContentItem__image" loading="lazy" src="/-/media/Irena/Images/Home/News/Indonesia-tile.JPG?w=100&amp;h=123&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=964578153A65BF2BCF7A0925193983D1" /></picture>
+    <div class="c-BoxRelatedContentItem__content">
+<a href="/News/pressreleases/2022/Oct/Renewable-Pathway-More-Cost-Effective-than-Fossil-Fuels-in-Indonesia" class="c-BoxRelatedContentItem__heading" >            <div class="Heading ">
+                <h3 class="Heading__text ">
+                    Renewable Pathway More Cost-effective than Fossil Fuels in Indonesia
+                </h3>
+            </div>
+</a>
+        <div class="c-BoxRelatedContentItem__info">
+                <time class="c-BoxRelatedContentItem__date" datetime="2021-10-22">22 October</time>
+
+            <a href="/Search?contentType=922d770c-a4e6-4222-9483-3011736e2380&amp;orderBy=Date" title="Article" >Article</a>
+        </div>
+    </div>
+</div>
+    </li>
+    <li>
+        
+<div class="c-BoxRelatedContentItem  c-BoxRelatedContentItem--blueGradBg" data-jscomponent="BoxRelatedContentItem">
+    <div class="c-BoxRelatedContentItem__content">
+<a href="/REmember/Login" class="c-BoxRelatedContentItem__loginDetails" >            <div class="Heading c-BoxRelatedContentItem__heading">
+                <h3 class="Heading__text ">
+                    Member Login
+                </h3>
+            </div>
+                <span class="c-BoxRelatedContentItem__icon">
+                    <span class="icon" aria-hidden="true">
+                        <svg>
+                            <use xlink:href="/assets/icons/user.svg#user-user"/>
+                        </svg>
+                    </span>
+                </span>
+            <p class="c-BoxRelatedContentItem__loginText">For more news, log into your Member's Account</p>
+            <div class="Heading c-BoxRelatedContentItem__subHeading">
+                <h4 class="Heading__text ">
+                    Log in to your account
+                </h4>
+            </div>
+</a>    </div>
+</div>
+
+    </li>
+</ul>
+<div class="m-LatestNews__peakList">
+    <div class="Heading Heading--border">
+        <h3 class="Heading__text h2">
+            Latest news
+        </h3>
+        <a href="/News" class="Heading__link show-on-desktop" title="Browse all" >Browse all</a>
+    </div>
+    <ul>
+                    <li>
+                        <div class="c-NewsItemPeak" data-jscomponent="NewsItemPeak">
+                            <a href="/News/pressreleases/2025/Sep/29th-IRENA-Council-to-Advance-Global-Dialogue-on-Energy-Security-and-Supply-Chains">
+                                    <p class="c-NewsItemPeak__date">10 September</p>
+                                <div class="Heading Heading--border">
+                                    <h4 class="Heading__text ">
+                                        29th IRENA Council to Advance Global Dialogue on Energy Security and Supply Chains
+                                    </h4>
+                                </div>
+                            </a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="c-NewsItemPeak" data-jscomponent="NewsItemPeak">
+                            <a href="/News/articles/2025/Sep/Offshore-Wind-From-83-GW-Today-to-2000-GW-by-2050">
+                                    <p class="c-NewsItemPeak__date">9 September</p>
+                                <div class="Heading Heading--border">
+                                    <h4 class="Heading__text ">
+                                        Offshore Wind: From 83 GW Today to 2,000 GW by 2050
+                                    </h4>
+                                </div>
+                            </a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="c-NewsItemPeak" data-jscomponent="NewsItemPeak">
+                            <a href="/News/expertinsights/2025/Sep/Six-Principles-to-Ensure-the-Energy-Transition-Is-in-Harmony-with-Nature">
+                                    <p class="c-NewsItemPeak__date">3 September</p>
+                                <div class="Heading Heading--border">
+                                    <h4 class="Heading__text ">
+                                        Six Principles to Ensure the Energy Transition Is in Harmony with Nature
+                                    </h4>
+                                </div>
+                            </a>
+                        </div>
+                    </li>
+    </ul>
+</div>
+
+
+        </div>
+    </section>
+
+</div>    </div>
+</section>
+
+
+<section id="m05fe285bb6f344489f99a68e6c49c473" class="l-section l-section--fluid ">
+        <div class="l-section__placeholder">
+            
+
+
+
+<div class="m-NewsletterSocialMedia  " data-jsmodule="NewsletterSocialMedia">
+<a href="/subscriptionform" title="Subscribe to the newsletter" >        <div class="m-NewsletterSocialMedia__bgImage">
+            <picture><source media="(min-width: 2540px)" srcset="/-/media/Irena/Modules-Content/NewsletterSM/NewsletterSMbgdesktopx2.jpg?w=3200&amp;h=368&amp;as=1&amp;cc=1&amp;hash=C28D6FBF60BE0E385E0EA76214BD8681" /><source media="(min-width: 1260px)" srcset="/-/media/Irena/Modules-Content/NewsletterSM/NewsletterSMbgdesktopx2.jpg?w=1600&amp;h=184&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=EA31DC2FC26436D7EF8B72732A101C5E 1x, /-/media/Irena/Modules-Content/NewsletterSM/NewsletterSMbgdesktopx2.jpg?w=3200&amp;h=368&amp;as=1&amp;cc=1&amp;hash=C28D6FBF60BE0E385E0EA76214BD8681 2x" /><source srcset="/-/media/Irena/Modules-Content/NewsletterSM/NewsletterSMbgmobilex2.jpg?w=375&amp;h=422&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=0B620C047E56B4C994EE506B721A7D3A 1x, /-/media/Irena/Modules-Content/NewsletterSM/NewsletterSMbgmobilex2.jpg?w=750&amp;h=844&amp;as=1&amp;cc=1&amp;hash=99869BF145A0081FE1DFFA883DFDEC3C 2x" /><img alt="Newsletter section background - the Space" loading="lazy" src="/-/media/Irena/Modules-Content/NewsletterSM/NewsletterSMbgdesktopx2.jpg?w=533&amp;h=61&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=5D3A14A0AC83D97E7D1543BC7E1D02FA" /></picture>
+        </div>
+    <div class="l-wrapper">
+        <div class="m-NewsletterSocialMedia__wrapper">
+                <span class="m-NewsletterSocialMedia__icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="70" height="72" viewbox="0 0 70 72">
+                        <image id="L1" width="36" height="52" transform="translate(17 20)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAA0CAYAAADi1poDAAAABHNCSVQICAgIfAhkiAAABrpJREFUWEe9mQlQlVUUx3/PJVc0TcnMvVTUUrRJJfcFF3LcJytbNI3MxlyybMalKdMpmnFJW9TSGiWVsWxSQTTJMgU1ckzNpFKpVDQ0EzRxgeb/uBc+Hjx4woM7w7z5vu9+9/6/c8/5n/85uOqu34orPg3niJnSmw6Naztv1QEmAa2AZGA18JMmdHwzhuTzl/O8X5yLrJAA92suT0ANa1dj/6yBuFw5y3YDvgAEyo7/gIYH/rhwfsDCuOLsn+8dr4Am9mrBa4Pb2heqAj8CLYG9wOdAH6A/cDIwKrapX9A4FslnodipfQhuVMtO6QzEA6lAG+AcUNEcV9C8zYfvXHzllO75beQBdHetqiTODnMelyyxFTgEtAOyzM6613/e5sNtF185pWd+G3kANRCgOWHOxfsBscARIBi4YR5uA0JnbTxYefn1lAy/ofF06nIuF8kRw7itQjm7R6GAZmw4UGVV5rmrpQZIC++a0Y8W9Wr4CqjSqsxz10oV0JrxXQhtc5dPgKauTxwR6UoVJfht5IuyuUPbEd6juU+A1sSfCJ/2Z9IKv6EpiBjHdrmHt0a29wlQanpGeOvonaULqHdQPdY+19UnQMC4wKjYlWZyBcNRuhQ96E/+ZanCJ0PmO7Imdaqzd+YAXwG9BOwzaUXU8GtRu2bcuMmxlDT6L9hBZlYuVq+po0I5FycjhlGxvDv0Cw17QFm1mgGRCWwEXgDOFgVszMo9xBw6nTPNKyDNSJg5gKZ1qvsCSHOUOs4A9wHlga+BVcBAoKZh+U+BJCfIxOQLhC3KTcyFApIPyZd8sNBOYJQBJVWwyYDwNNBFYKxh+sHmYdyQJTujEo6nyrIUCmj+8GDGdbu3MEDbgb7A88CHjt2/AwRM7L3UHN0IQEk639h25MyWJz/aPQy4XiigyPCu9G1VqIUsoPHAx46dvge6AG8Dr5r78jE5fGNAeU9RKT01PiuLGt0jts1NSrk0xyug1vVrEjc91Gb83sCOApJrKDAUmAukOAAtBx41/rPbcV9aqiMwH5hp7j8LLF+372TS5LU/tMwDSBNc8WnSOYErnu7M4OAGdq0eQGQBgLwF0W2GAnLDJ3vmZ8AQI+4SzMvaJOnajcxKQbO+qp7eoYqsli1hDaDVC0Y9MHJ0Z7cItAJWv9rkMCD6tvKjqKj2fK5jCwROeDwQuE5jVu7ZFF09ze3sTkDJZxeObORlp5IC8vYBEcDLkQknMqatT6ybFRKQ5ga0u+dD5ZsHBiha5KTHgHDgJvCeUYqlBUhqcMvpi1dOt389ullWSECG63z6VWpXq6Qv+BboDjxjiE33hhth76kYb/XIvM3XMYowA3pGbK989My/111Z2flEvvIb0AxQZH1jVhDXKMRLC5C22QV0PZZyaULcLynLLCCRjo5KUlHVxc8GkLdc5i8LaR0RqPKffidZQMpDqkQvAVJnf5choCnAQvkSMMgCskej81SVaCuJsrCQiHStkTGdLCAlPlG6qF+5yI6yADTIJGWdULAFNBt4A1gHPFbGgB4GNhuXyQG0zHDPO8ArZQxI8kWG2K98Zy0UbRLii8ASByBbSivqVEoXN3UUFpVq87wLxABhAiQOOmA2FBFKhnr6kDgqyLC3P0Neay0CJgMfABMFSNxzFKivRGe83W6qNogstgd4399IzHrSsb1MQ2ypADUx9C0pqQ6ZZ0YuJRzuZe8wlYo+PERyXoAeNFaRUFdjKm9/rzThgOot+c5fxiUuC5ASqhKreoctTHFXujByV18ATHXSjQApbajplG4AyVJlMVQyJZpgEjF/ok0FSH1EhbVE+FOmw1oWgOSvYmfru8ctIP2KEKebaJNPlbzPW/QnqYRS5KoAkENn6yCjhxTyB41AlyAfXfR6JZ4hvlPl4qxEcgBpdRV0G8w2aoyrTPFr/9DxCbcbqqlrOEgVsHtYC9nrCcaMYm/V6E/40jgohq1U16lxmo9qPAFZS0mKWAZ/xJRBxdjX6yvWZ6NMbyBnYkGA9FApRBlYLK6m+eNGW/sDlMJdmV113jijw4oEpAkCIyWnRoF4Sn1qd6eihEP0Iv0uYNLvedo03ixk99T/NeRLSr6Stv6QH9LsWk8dErVYnL2BfE7t+fHW+fxZBgmEAKn/KHB5+gBFWchqalWu95fwqOzrKtd/LykgNTPVDJAPqUT6xwFOZa+3noDnN4iN5ZvqcOjIlMxvyULqE0reaqjWFz+dMlEoDtH1l4CEuq9D76ijqiNTpaz1fIoyTdILKuBU2dr/yCgJ6ihlKS2uDppY/laGPk45TJLZ3Rey43+SJpb9tZe3gQAAAABJRU5ErkJggg=="/>
+                        <image id="Layer_770" data-name="Layer 770" width="70" height="45" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEYAAAAtCAYAAAATHR0dAAAABHNCSVQICAgIfAhkiAAABZ9JREFUaEPtmnnIplMYxn+ffacwWbJTZE0kki2yFY0YJFtZUmIoFJKl8JedPyyFbIOxJEITY19G2SIUsiS7UPatX51Hz/t4lnOeZd6vd5z6apr3nPuccz3Xfd/Xuc+ZmjH7Hjq004BzgCWAqQ52+hz6F/AhsC/wRVvDUx2BeRjYL0zugsYNTn7+HYEXxwXMHGAWcClwcyQwvwN/Jy5YRi4WMWY54FFgdWAL4K2IMaVdZMyWwIHA4okLdnOHA5sBpwBXRy5iJWDJyL5Zt28i+2tXN1obuB74NPJjZeZl3J/AgwLzOLBX5MRV3U4HLo+wcShwE7B0RN98l+eBvYFfGsatALwTgEmcYqT7PIF5CtgFeBp4L9HansD6QCwwut0NLRjzUgimMcC8C6zlVwe+StzPJsCuYiEwTwK7ATOBBxIN3RHc6WTg2sixKwbGxMYZ6f11pG3j0CcBmI2ADyLHZd0MKWIwPw/MxYBZJibIacgsdElg2zWAIBmnmlqb4KvdJtsCbfC9E1gVOCEE35T97A+cXQSmaUOL0u8jjPkS+D6BMX6hNYHlA9W/Sxg7FMiyY93ALjOSMSlWW+kBKwMziow5DrglYXMaujek+jOAK3Jj/wiu1gSA6TV24U22/FDGL7XLGsDOgEE7xZWOBm4sAuN/3to0e+H3ucBBwGzgytxvsmi1Gl0kGD8DsrTPtizwfmDy9sAricaPDBiMuNKxQb2m2LovZLN8ulZ1zgc2qAmYsu0n4BDgiZQJI3SMkkMX3wF4OdG25FDBDwLM1sBrYUFuvniGkvIyStZ4CNUF+2oKvGkLjEeMNwCD8U7AtyW7vh1QHOb1zzrA+SEAxgAlwDLisiDjHTMoMAYuF2wgK7ZsMWoF/13mShkwijJtefYoNkWUYioPTObfMaBkfX4NbuNHqAJmG+CoCreWzfcH1e/4Wlc6CbiuZnUGTTf8QwMwPwLHBwmQzzwCeiFgcMwDo3sdHBgTo4q1KTONZ1krY4wf8bCa/TwXMlgjMOZxVaOTFBfoYoz0ZqMqxmwFvB752U8FrorsG9OtDBjLDwJj6SK/H/ciYx4CXgjGBw2+Ls6D4uY1GsUFKiZPBN6O2XFkn0FjjGtYBViqYjEGUwWcrSzGRO5hkG5VwKipqoReXkvVMsZaqVljmYqlqyYtZxprUoAxmBt3hmxlwHgo9K8KGJWuhbbGGHMAcFsNY14F9mgBTBkg2hla4CkBzqwARpdW7evSjcDYwawjY8qCr5V32dKHK1nmlOafR5yZLFf81kC3KldSIxVLt1nw9bBpEI4CJpbuKa5UZdOKmwA1HSZV0Ra6va7JdEvR5uDBd2ECoxZRFMa2RwDdvUw4ThQw5wYtUVce0KU3DSUBheC2gLFuohmj+Lorki5vhvuifYDHJh0YtYMFspiWud0iAYyF65gLNbOXRw2vRrzV8NpnobjSMQlfLltQH1kpvzn1xBElGzadmnI3BD4LwbqsnNE1+HoKl70jhaoupc3YC7cmd1Hs7V7TSc1hpXFeRZ+uwIyUNp8Jx+6PQg02tnhsptg4nKv6AsYzmsUtxZi6xj/PbK7J44SFqbrLtzJgHHtRuOLVXlVJQ1ZalvVm9Vkv3MwI3il3aX0B02UNji0DxpsIY5OPD2LbHIEx+Fk0Sn3tIMLnAb5Dmc7ACMZ6oQzSBEz22mFB14dDd4dK/3QHpgmQ//zeFZi+s1LyBgoDugbff81NCjC+t7Ew/j8wA6Xr3hnTd1G7rUuZQD4O6rjNTWTvwFwQCuAWk/q+j44Fabsw94LwYmGswOSfs1ogV86bqcbRrEP7vMxrEttYn7OeBfiXLcbnXanv3voC0TWo3g3APjfzCtiSaavWNSs5qfVhfXucbpRt3oOmwtPSp6XQ1q0PYFpPPsBAq3w+Z+3c+gTGM4msmYj2D7DC5KgSLd50AAAAAElFTkSuQmCC"/>
+                    </svg>
+                </span>
+
+                <div class="m-NewsletterSocialMedia__colLeft">
+                        <p class="m-NewsletterSocialMedia__header">Stay up to date</p>
+                                            <span class="m-NewsletterSocialMedia__link Link">Subscribe to the newsletter</span>
+                
+                </div>
+                <div class="m-NewsletterSocialMedia__colRight">
+                        <span class="m-NewsletterSocialMedia__description">Stories you might have missed, key data and upcoming events information straight into your mailbox</span>
+                                    </div>
+        </div>
+    </div>
+</a></div>
+
+
+        </div>
+</section>
+
+<section id="mb379f0d464844e41b4b931d8a5efef6e" class="l-section l-section--container ">
+    <div class="l-section__placeholder">
+
+
+
+<!--KeyData #START-->
+<div class="m-KeyData" data-jsmodule="KeyData">
+    <div class="Heading Heading--border">
+<h2 class="Heading__text h2">
+Key Data
+</h2>        <a href="/Data" class="Heading__link show-on-desktop" title="Browse all statistics" >Browse all statistics</a>
+    </div>
+    <div class="m-KeyData__container">
+        <ul class="m-KeyData__elem-list">
+            
+<!--KeyDataItem #START-->
+<li class="m-KeyData__item">
+    <div class="Heading m-KeyData__heading">
+<h3 class="Heading__text h3">
+Global renewable generation capacity (GW)
+</h3>    </div>
+        <!--Chart #START-->
+        <div class="c-Chart" data-jscomponent="Chart">
+            <div class="c-Chart__graph" data-js="chart-graph" data-api="/-/media/Irena/Files/Key-data-charts/Global-Renewable-Generation-Capacity2.json" data-error="Error loading chart, please try again later" id="Global-Renewable-Generation-Capacity2"   data-interactive-values="true" data-height="150" data-axis="x"></div>
+                <div class="c-Chart__data is--hide" data-js="chart-bot-data">
+                        <p class="c-Chart__val">
+                            <span data-js="chart-val-pres"></span><span class="c-Chart__unit">GW</span>
+                        </p>
+
+                        <p class="c-Chart__trend ">
+                            <span data-js="chart-val-trend">
+                                <span data-js="data-trend-val" class="c-Chart__trend-graph"></span>% since
+                                <span data-js="data-trend-date"></span>
+                            </span>
+                        </p>
+                </div>
+        </div>
+        <!--Chart #END-->
+</li>
+<!--KeyDataItem #END-->
+<!--KeyDataItem #START-->
+<li class="m-KeyData__item">
+    <div class="Heading m-KeyData__heading">
+<h3 class="Heading__text h3">
+Global jobs (million)
+</h3>    </div>
+        <!--Chart #START-->
+        <div class="c-Chart" data-jscomponent="Chart">
+            <div class="c-Chart__graph" data-js="chart-graph" data-api="/-/media/Irena/Files/Key-data-charts/Global-Jobs2.json" data-error="Error loading chart, please try again later" id="Global-Jobs2"   data-interactive-values="true" data-height="150" data-axis="x"></div>
+                <div class="c-Chart__data is--hide" data-js="chart-bot-data">
+                        <p class="c-Chart__val">
+                            <span data-js="chart-val-pres"></span><span class="c-Chart__unit">M</span>
+                        </p>
+
+                </div>
+        </div>
+        <!--Chart #END-->
+</li>
+<!--KeyDataItem #END-->
+<!--KeyDataItem #START-->
+<li class="m-KeyData__item">
+    <div class="Heading m-KeyData__heading">
+<h3 class="Heading__text h3">
+Power generation costs (2024 USD/kWh)
+</h3>    </div>
+        <!--Chart #START-->
+        <div class="c-Chart" data-jscomponent="Chart">
+            <div class="c-Chart__graph" data-js="chart-graph" data-api="/-/media/Irena/Files/Key-data-charts/Power-Generation-costs-pv-onshore-offshore-no-csp2.json" data-error="Error loading chart, please try again later" id="Power-Generation-costs-pv-onshore-offshore-no-csp2" data-show-x-axis-label="true"   data-height="260" data-axis="y"></div>
+        </div>
+        <!--Chart #END-->
+</li>
+<!--KeyDataItem #END-->
+        </ul>
+    </div>
+</div>
+<!--KeyData #END-->
+    </div>
+</section>
+
+
+<section id="me8eaa83cf6084247b09605782d55ded6" class="l-section l-section--fluid ">
+        <div class="l-section__placeholder">
+            
+
+
+<!-- RecentPublications #START -->
+<div class="m-RecentPublications" data-jsmodule="RecentPublications" data-timeline-eventsperview="2" data-boxrelatedcontent-space="29" id="maea6eeb379904f3295d2318c8527e150">
+    <div class="l-wrapper">
+        <div class="swiper-container">
+            <div class="Heading Heading--border Heading--rightPadForButtons">
+<h2 class="Heading__text">
+Recent publications
+</h2>
+                <a href="/Publications" class="Heading__link show-on-desktop" title="Browse all publications" >Browse all publications</a>
+            </div>
+
+            <div class="swiper-navigation is--hide">
+                <button class="icon icon--swiper swiper-button-prev">
+                    <svg><use xlink:href="/assets/icons/arrows.svg#arrows-swiper" /></svg>
+                </button>
+                <button class="icon icon--swiper swiper-button-next">
+                    <svg><use xlink:href="/assets/icons/arrows.svg#arrows-swiper" /></svg>
+                </button>
+            </div>
+            <ul class="swiper-wrapper">
+                                <li class="swiper-slide">
+                                    
+
+<div class="c-Publication " data-jscomponent="Publication">
+    <div class="c-Publication__image c-Publication__image--wider">
+        <a href="/Publications/2025/Sep/Decentralised-renewable-energy-for-fisheries-in-Mauritania">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Publication/2025/Sep/DRE-for-artisanal-fisheries-in-Mauritania-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=1F7C499C6FD1CFCA14602697370ABD7A" /><source srcset="/-/media/Images/IRENA/Agency/Publication/2025/Sep/DRE-for-artisanal-fisheries-in-Mauritania-cover.png?w=206&amp;h=291&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=DCD1CF56C5110B0C9197F32D27D629CF 1x, /-/media/Images/IRENA/Agency/Publication/2025/Sep/DRE-for-artisanal-fisheries-in-Mauritania-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=1F7C499C6FD1CFCA14602697370ABD7A 2x" /><img alt="" class="c-Publication__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Publication/2025/Sep/DRE-for-artisanal-fisheries-in-Mauritania-cover.png?w=68&amp;h=97&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=FF21472713E2C5E83D668825C1738C43" /></picture>        </a>
+    </div>
+    <div class="c-Publication__content c-Publication__content--shortLeftPad">
+        <span class="c-Publication__label"></span>
+        <a href="/Publications/2025/Sep/Decentralised-renewable-energy-for-fisheries-in-Mauritania">
+            <div class="Heading ">
+                <h3 class="Heading__text ">Decentralised renewable energy for artisanal fisheries in Mauritania</h3>
+            </div>
+        </a>
+        <div class="c-Publication__text c-Publication__text--mgTop"><p>This report assesses the opportunities and barriers for deploying decentralised renewable energy (DRE) solutions to power Mauritania's artisanal fishing value chain to improve energy access in the sector.</p></div>
+        <a class="c-Publication__linkView" href="/Publications/2025/Sep/Decentralised-renewable-energy-for-fisheries-in-Mauritania">View</a>
+        <div class="c-Publication__info c-Publication__info--internal">
+            <time class="c-Publication__date" datetime="2025-09-03">September 2025</time>
+                <span class="c-Publication__topics">Energy transition</span>
+                            <span class="c-Publication__language">English</span>
+        </div>
+    </div>
+</div>
+                                </li>
+                                <li class="swiper-slide">
+                                    
+
+<div class="c-Publication " data-jscomponent="Publication">
+    <div class="c-Publication__image c-Publication__image--wider">
+        <a href="/Publications/2025/Aug/Electrification-with-renewables-Enhancing-healthcare-delivery-in-Mali">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Publication/2025/Aug/Electrification-with-renewables-Mali-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=2BA4C43439870B7D11A94AE2F63D7153" /><source srcset="/-/media/Images/IRENA/Agency/Publication/2025/Aug/Electrification-with-renewables-Mali-cover.png?w=206&amp;h=291&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=4934BB2C5AC63CFCE4E13F6A5B7087BC 1x, /-/media/Images/IRENA/Agency/Publication/2025/Aug/Electrification-with-renewables-Mali-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=2BA4C43439870B7D11A94AE2F63D7153 2x" /><img alt="" class="c-Publication__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Publication/2025/Aug/Electrification-with-renewables-Mali-cover.png?w=68&amp;h=97&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=1911E011A592C0E091B5343A99F7B40A" /></picture>        </a>
+    </div>
+    <div class="c-Publication__content c-Publication__content--shortLeftPad">
+        <span class="c-Publication__label"></span>
+        <a href="/Publications/2025/Aug/Electrification-with-renewables-Enhancing-healthcare-delivery-in-Mali">
+            <div class="Heading ">
+                <h3 class="Heading__text ">Electrification with renewables: Enhancing healthcare delivery in Mali</h3>
+            </div>
+        </a>
+        <div class="c-Publication__text c-Publication__text--mgTop"><p>This report assesses the opportunities for integrating decentralised renewable energy (DRE) solutions to power key facilities in Mali’s public health system.</p></div>
+        <a class="c-Publication__linkView" href="/Publications/2025/Aug/Electrification-with-renewables-Enhancing-healthcare-delivery-in-Mali">View</a>
+        <div class="c-Publication__info c-Publication__info--internal">
+            <time class="c-Publication__date" datetime="2025-08-28">August 2025</time>
+                <span class="c-Publication__topics">Energy transition</span>
+                            <span class="c-Publication__language">English</span>
+        </div>
+    </div>
+</div>
+                                </li>
+                                <li class="swiper-slide">
+                                    
+
+<div class="c-Publication " data-jscomponent="Publication">
+    <div class="c-Publication__image c-Publication__image--wider">
+        <a href="/Publications/2025/Jul/Energy-Transition-Assessment-Iraq">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jul/IRAQ-ETA-Report-Cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=4221A139C9F9DFA33F5C698266BEBBDF" /><source srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jul/IRAQ-ETA-Report-Cover.png?w=206&amp;h=291&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=E44585B3E74A9F7351F224BFA3824FAB 1x, /-/media/Images/IRENA/Agency/Publication/2025/Jul/IRAQ-ETA-Report-Cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=4221A139C9F9DFA33F5C698266BEBBDF 2x" /><img alt="" class="c-Publication__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Publication/2025/Jul/IRAQ-ETA-Report-Cover.png?w=68&amp;h=97&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=3BC51BB0B08014667BE64C06A789C788" /></picture>        </a>
+    </div>
+    <div class="c-Publication__content c-Publication__content--shortLeftPad">
+        <span class="c-Publication__label"></span>
+        <a href="/Publications/2025/Jul/Energy-Transition-Assessment-Iraq">
+            <div class="Heading ">
+                <h3 class="Heading__text ">Energy transition assessment: Iraq</h3>
+            </div>
+        </a>
+        <div class="c-Publication__text c-Publication__text--mgTop"><p>This assessment evaluates Iraq’s current energy landscape, highlighting the barriers to renewable energy adoption and outlining key recommendations for a sustainable energy transition.</p></div>
+        <a class="c-Publication__linkView" href="/Publications/2025/Jul/Energy-Transition-Assessment-Iraq">View</a>
+        <div class="c-Publication__info c-Publication__info--internal">
+            <time class="c-Publication__date" datetime="2025-07-24">July 2025</time>
+                <span class="c-Publication__topics">Energy transition</span>
+                            <span class="c-Publication__language">English</span>
+        </div>
+    </div>
+</div>
+                                </li>
+                                <li class="swiper-slide">
+                                    
+
+<div class="c-Publication " data-jscomponent="Publication">
+    <div class="c-Publication__image c-Publication__image--wider">
+        <a href="/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jul/Renewable-Power-Generation-Costs-in-2024-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=AC090201482C1F6B3AE855CE4617CF9F" /><source srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jul/Renewable-Power-Generation-Costs-in-2024-cover.png?w=206&amp;h=291&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=F61138A84884DA8A0BAC2893EB7BF381 1x, /-/media/Images/IRENA/Agency/Publication/2025/Jul/Renewable-Power-Generation-Costs-in-2024-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=AC090201482C1F6B3AE855CE4617CF9F 2x" /><img alt="" class="c-Publication__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Publication/2025/Jul/Renewable-Power-Generation-Costs-in-2024-cover.png?w=68&amp;h=97&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=DDB85BCF7D2CA3C36CA5D9BDE2A746F5" /></picture>        </a>
+    </div>
+    <div class="c-Publication__content c-Publication__content--shortLeftPad">
+        <span class="c-Publication__label"></span>
+        <a href="/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024">
+            <div class="Heading ">
+                <h3 class="Heading__text ">Renewable Power Generation Costs in 2024</h3>
+            </div>
+        </a>
+        <div class="c-Publication__text c-Publication__text--mgTop"><p>The latest cost analysis from IRENA shows that renewables continued to represent the most cost-competitive source of new electricity generation in 2024. </p></div>
+        <a class="c-Publication__linkView" href="/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024">View</a>
+        <div class="c-Publication__info c-Publication__info--internal">
+            <time class="c-Publication__date" datetime="2025-07-22">July 2025</time>
+                <span class="c-Publication__topics">Costs, Energy transition, Power Generation Costs</span>
+                            <span class="c-Publication__language">English</span>
+        </div>
+    </div>
+</div>
+                                </li>
+                                <li class="swiper-slide">
+                                    
+
+<div class="c-Publication " data-jscomponent="Publication">
+    <div class="c-Publication__image c-Publication__image--wider">
+        <a href="/Publications/2025/Jul/Renewable-energy-statistics-2025">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jul/RE-statistics-2025-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=3BE48F9F275D0AF9F6EFAD61D4F9F909" /><source srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jul/RE-statistics-2025-cover.png?w=206&amp;h=291&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=649BFDCAB8F7A977B2899DEF8D074CE8 1x, /-/media/Images/IRENA/Agency/Publication/2025/Jul/RE-statistics-2025-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=3BE48F9F275D0AF9F6EFAD61D4F9F909 2x" /><img alt="" class="c-Publication__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Publication/2025/Jul/RE-statistics-2025-cover.png?w=68&amp;h=97&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=0DCC25BED27303045D511665E89B1886" /></picture>        </a>
+    </div>
+    <div class="c-Publication__content c-Publication__content--shortLeftPad">
+        <span class="c-Publication__label"></span>
+        <a href="/Publications/2025/Jul/Renewable-energy-statistics-2025">
+            <div class="Heading ">
+                <h3 class="Heading__text ">Renewable energy statistics 2025</h3>
+            </div>
+        </a>
+        <div class="c-Publication__text c-Publication__text--mgTop"><p>This publication presents renewable energy statistics for the last decade (2015-2024).</p></div>
+        <a class="c-Publication__linkView" href="/Publications/2025/Jul/Renewable-energy-statistics-2025">View</a>
+        <div class="c-Publication__info c-Publication__info--internal">
+            <time class="c-Publication__date" datetime="2025-07-10">July 2025</time>
+                <span class="c-Publication__topics">Energy transition</span>
+                            <span class="c-Publication__language">English, French, Spanish</span>
+        </div>
+    </div>
+</div>
+                                </li>
+                                <li class="swiper-slide">
+                                    
+
+<div class="c-Publication " data-jscomponent="Publication">
+    <div class="c-Publication__image c-Publication__image--wider">
+        <a href="/Publications/2025/Jun/Analysis-of-the-potential-for-green-hydrogen-and-related-commodities-trade">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jun/Analysis-hydrogen-cover.jpg?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=862C1C13E747A3143005AECE6EF81498" /><source srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jun/Analysis-hydrogen-cover.jpg?w=206&amp;h=291&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=6D365794AE06E120AD23BC02732DE35B 1x, /-/media/Images/IRENA/Agency/Publication/2025/Jun/Analysis-hydrogen-cover.jpg?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=862C1C13E747A3143005AECE6EF81498 2x" /><img alt="" class="c-Publication__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Publication/2025/Jun/Analysis-hydrogen-cover.jpg?w=68&amp;h=97&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=0E5E2E46D14E4B2DE113C9D61E58E08B" /></picture>        </a>
+    </div>
+    <div class="c-Publication__content c-Publication__content--shortLeftPad">
+        <span class="c-Publication__label"></span>
+        <a href="/Publications/2025/Jun/Analysis-of-the-potential-for-green-hydrogen-and-related-commodities-trade">
+            <div class="Heading ">
+                <h3 class="Heading__text ">Analysis of the potential for green hydrogen and related commodities trade</h3>
+            </div>
+        </a>
+        <div class="c-Publication__text c-Publication__text--mgTop"><p>This analysis explores the tecno-economic potential for the trading of green hydrogen and its associated commodities such as ammonia, e-methanol and direct reduced iron. </p></div>
+        <a class="c-Publication__linkView" href="/Publications/2025/Jun/Analysis-of-the-potential-for-green-hydrogen-and-related-commodities-trade">View</a>
+        <div class="c-Publication__info c-Publication__info--internal">
+            <time class="c-Publication__date" datetime="2025-07-02">July 2025</time>
+                <span class="c-Publication__topics">Energy transition, Hydrogen, Green hydrogen</span>
+                            <span class="c-Publication__language">English</span>
+        </div>
+    </div>
+</div>
+                                </li>
+                                <li class="swiper-slide">
+                                    
+
+<div class="c-Publication " data-jscomponent="Publication">
+    <div class="c-Publication__image c-Publication__image--wider">
+        <a href="/Publications/2025/Jul/Energy-transition-in-the-Mediterranean-Optimising-trans-regional-energy-flows">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jul/Optimising-trans-regional-energy-flows-Mediterranean-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=022CAD15DFF21C3961335AEE2CEBE82B" /><source srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jul/Optimising-trans-regional-energy-flows-Mediterranean-cover.png?w=206&amp;h=291&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=408307F17B959115A2904D3846BFAD2B 1x, /-/media/Images/IRENA/Agency/Publication/2025/Jul/Optimising-trans-regional-energy-flows-Mediterranean-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=022CAD15DFF21C3961335AEE2CEBE82B 2x" /><img alt="" class="c-Publication__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Publication/2025/Jul/Optimising-trans-regional-energy-flows-Mediterranean-cover.png?w=68&amp;h=97&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=71B786C1CB50C8379B98F1E85C6B6AF0" /></picture>        </a>
+    </div>
+    <div class="c-Publication__content c-Publication__content--shortLeftPad">
+        <span class="c-Publication__label"></span>
+        <a href="/Publications/2025/Jul/Energy-transition-in-the-Mediterranean-Optimising-trans-regional-energy-flows">
+            <div class="Heading ">
+                <h3 class="Heading__text ">Energy transition in the Mediterranean: Optimising trans-regional energy flows</h3>
+            </div>
+        </a>
+        <div class="c-Publication__text c-Publication__text--mgTop"><p>The Mediterranean is a Renewables-rich region. This brochure provides early insights on IRENA’s work with the European Commission to enhance the energy transition in the region.</p></div>
+        <a class="c-Publication__linkView" href="/Publications/2025/Jul/Energy-transition-in-the-Mediterranean-Optimising-trans-regional-energy-flows">View</a>
+        <div class="c-Publication__info c-Publication__info--internal">
+            <time class="c-Publication__date" datetime="2025-07-01">July 2025</time>
+                <span class="c-Publication__topics">Energy transition</span>
+                            <span class="c-Publication__language">English</span>
+        </div>
+    </div>
+</div>
+                                </li>
+                                <li class="swiper-slide">
+                                    
+
+<div class="c-Publication " data-jscomponent="Publication">
+    <div class="c-Publication__image c-Publication__image--wider">
+        <a href="/Publications/2025/Jun/Enabling-green-hydrogen-development-North-Africa">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jun/Enabling-GH-development-North-Africa-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=360D3C7B57FFEC53C53188BC39EAB7AD" /><source srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jun/Enabling-GH-development-North-Africa-cover.png?w=206&amp;h=291&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=FB887664CF4ED81DEAEC56921703A0F5 1x, /-/media/Images/IRENA/Agency/Publication/2025/Jun/Enabling-GH-development-North-Africa-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=360D3C7B57FFEC53C53188BC39EAB7AD 2x" /><img alt="" class="c-Publication__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Publication/2025/Jun/Enabling-GH-development-North-Africa-cover.png?w=68&amp;h=97&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=4C9F63C9CCFBB55FE711DB025AD61184" /></picture>        </a>
+    </div>
+    <div class="c-Publication__content c-Publication__content--shortLeftPad">
+        <span class="c-Publication__label"></span>
+        <a href="/Publications/2025/Jun/Enabling-green-hydrogen-development-North-Africa">
+            <div class="Heading ">
+                <h3 class="Heading__text ">Enabling green hydrogen development: North Africa</h3>
+            </div>
+        </a>
+        <div class="c-Publication__text c-Publication__text--mgTop"><p>This report explores how North Africa can harness green hydrogen for industrial growth, highlighting key enablers and barriers to its development.</p></div>
+        <a class="c-Publication__linkView" href="/Publications/2025/Jun/Enabling-green-hydrogen-development-North-Africa">View</a>
+        <div class="c-Publication__info c-Publication__info--internal">
+            <time class="c-Publication__date" datetime="2025-06-30">June 2025</time>
+                <span class="c-Publication__topics">Energy transition, Hydrogen, Green hydrogen</span>
+                            <span class="c-Publication__language">English</span>
+        </div>
+    </div>
+</div>
+                                </li>
+                                <li class="swiper-slide">
+                                    
+
+<div class="c-Publication " data-jscomponent="Publication">
+    <div class="c-Publication__image c-Publication__image--wider">
+        <a href="/Publications/2025/Jun/Developing-Sustainable-Capital-Markets-Financing-Energy-Transitions-and-Building-Project-Pipelines">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jun/ESCAP-Financing-Energy-Transitions-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=C5432CC57398BD596D1A18B6956D47D2" /><source srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jun/ESCAP-Financing-Energy-Transitions-cover.png?w=206&amp;h=291&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=AE5F7F4C8DC3897BED5101D0B1967D18 1x, /-/media/Images/IRENA/Agency/Publication/2025/Jun/ESCAP-Financing-Energy-Transitions-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=C5432CC57398BD596D1A18B6956D47D2 2x" /><img alt="" class="c-Publication__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Publication/2025/Jun/ESCAP-Financing-Energy-Transitions-cover.png?w=68&amp;h=97&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=7B0E9F28F00088049BF14B32473BC37F" /></picture>        </a>
+    </div>
+    <div class="c-Publication__content c-Publication__content--shortLeftPad">
+        <span class="c-Publication__label"></span>
+        <a href="/Publications/2025/Jun/Developing-Sustainable-Capital-Markets-Financing-Energy-Transitions-and-Building-Project-Pipelines">
+            <div class="Heading ">
+                <h3 class="Heading__text ">A Call to Action: Developing Sustainable Capital Markets, Financing Energy Transitions, and Building Project Pipelines</h3>
+            </div>
+        </a>
+        <div class="c-Publication__text c-Publication__text--mgTop"><p>This 6th edition of the UN ESCAP Financing for Development series, for which IRENA is a contributor, reviews sustainable debt capital markets, energy transition financing and green project pipelines in the Asia and the Pacific region.</p></div>
+        <a class="c-Publication__linkView" href="/Publications/2025/Jun/Developing-Sustainable-Capital-Markets-Financing-Energy-Transitions-and-Building-Project-Pipelines">View</a>
+        <div class="c-Publication__info c-Publication__info--internal">
+            <time class="c-Publication__date" datetime="2025-06-30">June 2025</time>
+                <span class="c-Publication__topics">Energy transition, Finance &amp; investment</span>
+                            <span class="c-Publication__language">English</span>
+        </div>
+    </div>
+</div>
+                                </li>
+                                <li class="swiper-slide">
+                                    
+
+<div class="c-Publication " data-jscomponent="Publication">
+    <div class="c-Publication__image c-Publication__image--wider">
+        <a href="/Publications/2025/Jun/Tracking-SDG-7-The-Energy-Progress-Report-2025">
+<picture><source media="(min-width: 2540px)" srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jun/Tracking-SDG7-2025-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=39417FAF882AC5EFB3659E3C15984D16" /><source srcset="/-/media/Images/IRENA/Agency/Publication/2025/Jun/Tracking-SDG7-2025-cover.png?w=206&amp;h=291&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=0632208DFC0F6FF8A6C33114FDB200D4 1x, /-/media/Images/IRENA/Agency/Publication/2025/Jun/Tracking-SDG7-2025-cover.png?w=412&amp;h=582&amp;as=1&amp;cc=1&amp;hash=39417FAF882AC5EFB3659E3C15984D16 2x" /><img alt="" class="c-Publication__image" loading="lazy" src="/-/media/Images/IRENA/Agency/Publication/2025/Jun/Tracking-SDG7-2025-cover.png?w=68&amp;h=97&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=BE7E5597DFEEC70BB8A05E509713E230" /></picture>        </a>
+    </div>
+    <div class="c-Publication__content c-Publication__content--shortLeftPad">
+        <span class="c-Publication__label"></span>
+        <a href="/Publications/2025/Jun/Tracking-SDG-7-The-Energy-Progress-Report-2025">
+            <div class="Heading ">
+                <h3 class="Heading__text ">Tracking SDG 7: The Energy Progress Report 2025</h3>
+            </div>
+        </a>
+        <div class="c-Publication__text c-Publication__text--mgTop"><p>This an annual report monitors global progress towards Sustainable Development Goal (SDG) 7, to ensure affordable, reliable, sustainable, and modern energy for all by 2030.</p></div>
+        <a class="c-Publication__linkView" href="/Publications/2025/Jun/Tracking-SDG-7-The-Energy-Progress-Report-2025">View</a>
+        <div class="c-Publication__info c-Publication__info--internal">
+            <time class="c-Publication__date" datetime="2025-06-25">June 2025</time>
+                <span class="c-Publication__topics">Energy transition</span>
+                            <span class="c-Publication__language">English</span>
+        </div>
+    </div>
+</div>
+                                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- RecentPublications #END -->
+
+        </div>
+</section>
+
+<section id="m7636ee46737241738fbcf411176fd162" class="l-section l-section--container ">
+    <div class="l-section__placeholder">
+
+
+
+
+
+<div class="Heading Heading--border h3">
+    <!-- Element Heading: Tag "h2" powinien być wybierany z listy nagłówków w CMS -->
+    <h2 class="Heading__text ">
+        Events
+    </h2>
+</div>
+
+
+<div class="m-Timeline " data-jsmodule="Timeline" data-timeline-eventsperview="3" data-no-slide-info="There are no upcoming events ...">
+    <div class="m-Timeline__container">
+        <div class="swiper-container m-Timeline__swiper" data-timeline-swiper="">
+            <div class="swiper-wrapper">
+                
+    <div class="swiper-slide m-Timeline__slide">
+        <time class="m-Timeline__date" datetime="2025-09-10">10 September</time>
+        <a href="/Events/2025/Sep/IRENA-29th-Meeting-of-the-Council" class="m-Timeline__type">Abu Dhabi, UAE</a>
+        <a href="/Events/2025/Sep/IRENA-29th-Meeting-of-the-Council" class="m-Timeline__title">
+            <div class="Heading Heading--noMargin">
+                <h3 class="Heading__text ">
+                    Twenty-Ninth Meeting of the IRENA Council
+                </h3>
+            </div>
+        </a>
+    </div>
+    <div class="swiper-slide m-Timeline__slide">
+        <time class="m-Timeline__date" datetime="2025-09-15">15 September</time>
+        <a href="/Events/2025/Sep/National-consultation-workshop-on-accelerating-Mozambiques-energy-transition" class="m-Timeline__type">Mozambique</a>
+        <a href="/Events/2025/Sep/National-consultation-workshop-on-accelerating-Mozambiques-energy-transition" class="m-Timeline__title">
+            <div class="Heading Heading--noMargin">
+                <h3 class="Heading__text ">
+                    National consultation workshop on accelerating Mozambique’s energy transition
+                </h3>
+            </div>
+        </a>
+    </div>
+    <div class="swiper-slide m-Timeline__slide">
+        <time class="m-Timeline__date" datetime="2025-09-23">23 September</time>
+        <a href="/Events/2020/Jun/IRENA-Insights" class="m-Timeline__type">Webinar</a>
+        <a href="/Events/2020/Jun/IRENA-Insights" class="m-Timeline__title">
+            <div class="Heading Heading--noMargin">
+                <h3 class="Heading__text ">
+                    IRENA Insights - Participatory Processes for Energy Planning: A Practical Toolkit
+                </h3>
+            </div>
+        </a>
+    </div>
+    <div class="swiper-slide m-Timeline__slide">
+        <time class="m-Timeline__date" datetime="2025-10-20">20 October</time>
+        <a href="/Events/2025/Oct/APRA-Investment-Forum-2025" class="m-Timeline__type">Freetown, Sierra Leone</a>
+        <a href="/Events/2025/Oct/APRA-Investment-Forum-2025" class="m-Timeline__title">
+            <div class="Heading Heading--noMargin">
+                <h3 class="Heading__text ">
+                    APRA Investment Forum 2025
+                </h3>
+            </div>
+        </a>
+    </div>
+    <div class="swiper-slide m-Timeline__slide">
+        <time class="m-Timeline__date" datetime="2025-10-29">29 October</time>
+        <a href="/Events/2025/Oct/6th-International-Forum-on-Long-term-Energy-Scenarios-for-the-Clean-Energy-Transition" class="m-Timeline__type">Bonn, Germany</a>
+        <a href="/Events/2025/Oct/6th-International-Forum-on-Long-term-Energy-Scenarios-for-the-Clean-Energy-Transition" class="m-Timeline__title">
+            <div class="Heading Heading--noMargin">
+                <h3 class="Heading__text ">
+                    6th International Forum on Long-term Energy Scenarios for the Clean Energy Transition
+                </h3>
+            </div>
+        </a>
+    </div>
+    <div class="swiper-slide m-Timeline__slide">
+        <time class="m-Timeline__date" datetime="2026-01-08">8 January</time>
+        <a href="/Events/2026/Jan/IRENA-Youth-Forum-2026" class="m-Timeline__type">Abu Dhabi, United Arab Emirates</a>
+        <a href="/Events/2026/Jan/IRENA-Youth-Forum-2026" class="m-Timeline__title">
+            <div class="Heading Heading--noMargin">
+                <h3 class="Heading__text ">
+                    IRENA Youth Forum 2026
+                </h3>
+            </div>
+        </a>
+    </div>
+
+
+            </div>
+        </div>
+        <div class="m-Timeline__buttons">
+            <button class="icon icon--swiper swiper-button-prev">
+                <svg>
+                    <use xlink:href="/assets/icons/arrows.svg#arrows-swiper"/>
+                </svg>
+            </button>
+            <button class="icon icon--swiper swiper-button-next">
+                <svg>
+                    <use xlink:href="/assets/icons/arrows.svg#arrows-swiper"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+</div>    </div>
+</section>
+
+
+<section id="m859e8cddb26247afab3c9408ef28d76c" class="l-section l-section--fluid ">
+        <div class="l-section__placeholder">
+            
+
+
+
+<section class="l-section l-section--fluid">
+    <!-- VideoCarousel #START -->
+    <div class="m-VideoCarousel colorBg--5" data-jsmodule="VideoCarousel" id="a0ec1170acc540b6bacd0c788ac53370">
+        <div class="l-wrapper">
+                <div data-swipercontainer="" class="swiper-container">
+                    <div data-swipernav="" class="swiper-navigation is--hide">
+                        <button class="icon icon--swiper swiper-button-prev">
+                            <svg><use xlink:href="/assets/icons/arrows.svg#arrows-swiper"></use></svg>
+                        </button>
+                        <button class="icon icon--swiper swiper-button-next">
+                            <svg><use xlink:href="/assets/icons/arrows.svg#arrows-swiper"></use></svg>
+                        </button>
+                    </div>
+
+                    <ul class="swiper-wrapper">
+                        
+
+
+<li data-swiperslide="" class="swiper-slide" id="cdf2283c199b479b897903479cfb63be">
+
+    <!-- VideoItem #START -->
+    <div class="c-VideoItem colorBg c-VideoItem--quotation" data-jscomponent="VideoItem">
+        <div class="c-VideoItem__videoWrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/vaNBxVMlS9g?enablejsapi=1" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+        </div>
+        <div class="c-VideoItem__content">
+
+            <div class="Heading ">
+
+<h2 class="Heading__text">
+Featured video
+</h2>            </div>
+
+            <div class="c-VideoItem__quotation c-VideoItem__quotation--quote">
+                
+Governments are facing a difficult task of bringing the health emergency under control while introducing major stimulus and recovery measures. The crisis has exposed deeply embedded vulnerabilities ...
+<br />
+<br />
+<strong>Francesco La Camera,</strong><br />
+IRENA Director-General
+
+            </div>
+
+            <div class="c-VideoItem__links">
+                <a href="https://www.youtube.com/watch?v=vaNBxVMlS9g" class="Link" rel="noopener noreferrer" target="_blank" title="opens new window" >Read more</a>
+                <a href="https://www.youtube.com/channel/UChwaz9BKMZZ3nPrw9gahErw" class="Link" rel="noopener noreferrer" target="_blank" >More videos</a>
+            </div>
+
+        </div>
+    </div>
+    <!-- VideoItem #END -->
+
+</li>
+
+
+
+<li data-swiperslide="" class="swiper-slide" id="bf7e32780f334ebab98f39f4491c9989">
+
+    <!-- VideoItem #START -->
+    <div class="c-VideoItem colorBg c-VideoItem--quotation" data-jscomponent="VideoItem">
+        <div class="c-VideoItem__videoWrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/KX8U-6QcpNs?enablejsapi=1" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+        </div>
+        <div class="c-VideoItem__content">
+
+            <div class="Heading ">
+
+<h2 class="Heading__text">
+Featured video
+</h2>            </div>
+
+            <div class="c-VideoItem__quotation c-VideoItem__quotation--quote">
+                Time to Transform European Commitments into Actions
+<br />
+<br />
+<strong>Francesco La Camera,</strong><br />
+IRENA Director-General<br />
+Euronews
+            </div>
+
+            <div class="c-VideoItem__links">
+                <a href="https://www.youtube.com/watch?v=KX8U-6QcpNs" class="Link" rel="noopener noreferrer" target="_blank" title="opens new window" >Read more</a>
+                <a href="https://www.youtube.com/channel/UChwaz9BKMZZ3nPrw9gahErw" class="Link" rel="noopener noreferrer" target="_blank" >More videos</a>
+            </div>
+
+        </div>
+    </div>
+    <!-- VideoItem #END -->
+
+</li>
+
+                    </ul>
+                </div>
+        </div>
+    </div>
+     <!-- VideoCarousel #END -->
+</section>
+        </div>
+</section>
+        
+
+    </main>
+    <footer id="footer">
+        
+<div class="m-Footer" data-jsmodule="Footer">
+    <div class="l-wrapper">
+        <div class="m-Footer__bottom">
+            <div class="m-Footer__bottomLeft">
+                    <div class="Heading m-Footer__heading">
+                        <h4 class="Heading__text ">
+                            IRENA essentials
+                        </h4>
+                    </div>
+                                                                                    <ul>
+                            <li>
+<a href="/About" >About IRENA</a>                            </li>
+                            <li>
+<a href="/About/Employment" title="Employment" >Employment</a>                            </li>
+                            <li>
+<a href="/About/Procurement" title="Procurement" >Procurement</a>                            </li>
+                            <li>
+<a href="/About/Contact" >Contact</a>                            </li>
+                            <li>
+<a href="/About/Membership" >Membership</a>                            </li>
+                            <li>
+<a href="/How-we-work/Collaborative-frameworks" title="Collaborative Frameworks" >Collaborative Frameworks</a>                            </li>
+                            <li>
+<a href="/Energy-Transition/Partnerships" >Partnerships</a>                            </li>
+                            <li>
+<a href="/Energy-Transition/Country-engagement" >Country engagement</a>                            </li>
+                            <li>
+<a href="/News" title="News" >News</a>                            </li>
+                            <li>
+<a href="/Events" title="Events" >Events</a>                            </li>
+                            <li>
+<a href="/Publications" title="Publications" >Publications</a>                            </li>
+                            <li>
+<a href="/Education" title="Education" >Education</a>                            </li>
+                    </ul>
+            </div>
+            <div class="m-Footer__bottomRight">
+                    <div class="Heading m-Footer__heading">
+                        <h4 class="Heading__text ">
+                            Newsletter
+                        </h4>
+                    </div>
+                                    <div class="m-NewsletterSmallForm " data-jsmodule="NewsletterSmallForm">
+                        
+
+
+    <form class="m-NewsletterSmallForm__form" action="/subscriptionform" method="post">
+        <input type="text" name="EmailId" class="m-NewsletterSmallForm__input" data-newslettersmallform-input="" placeholder="Enter e-mail address" aria-label="Subscribe" />
+        <button type="submit" class="m-NewsletterSmallForm__btn" data-newslettersmallform-submit="" disabled="">Go</button>
+    </form>
+
+
+                    </div>
+                                    <div class="c-SocialLinks" data-jscomponent="SocialLinks">
+                        <div class="c-SocialLinks__wrapper ">
+                            <ul class="c-SocialLinks__list">
+                                    <li>
+<a href="https://bsky.app/profile/irena-official.bsky.social" class="c-SocialLinks__icon" rel="noopener" target="_blank" title="Bluesky" >                                                <span class="icon" aria-hidden="true">
+                                                    <svg><use xlink:href="/assets/icons/bluesky.svg#socials-b" /></svg>
+                                                </span>
+</a>                                    </li>
+                                    <li>
+<a href="https://www.facebook.com/irena.org?ref=ts&amp;fref=ts" class="c-SocialLinks__icon" rel="noopener" target="_blank" title="Facebook" >                                                <span class="icon" aria-hidden="true">
+                                                    <svg><use xlink:href="/assets/icons/socials.svg#socials-f" /></svg>
+                                                </span>
+</a>                                    </li>
+                                    <li>
+<a href="https://twitter.com/irena" class="c-SocialLinks__icon" rel="noopener" target="_blank" title="Twitter" >                                                <span class="icon" aria-hidden="true">
+                                                    <svg><use xlink:href="/-/media/Images/IRENA/Agency/Social%20Icons/twitter.svg#Layer_1" /></svg>
+                                                </span>
+</a>                                    </li>
+                                    <li>
+<a href="https://www.youtube.com/user/irenaorg" class="c-SocialLinks__icon" rel="noopener" target="_blank" title="YouTube" >                                                <span class="icon" aria-hidden="true">
+                                                    <svg><use xlink:href="/assets/icons/socials.svg#socials-play" /></svg>
+                                                </span>
+</a>                                    </li>
+                                    <li>
+<a href="https://www.instagram.com/irenaimages/" class="c-SocialLinks__icon" rel="noopener" target="_blank" title="Instagram" >                                                <span class="icon" aria-hidden="true">
+                                                    <svg><use xlink:href="/assets/icons/socials.svg#socials-instagram" /></svg>
+                                                </span>
+</a>                                    </li>
+                                    <li>
+<a href="https://www.flickr.com/photos/irenaimages" class="c-SocialLinks__icon" rel="noopener" target="_blank" title="Flickr" >                                                <span class="icon" aria-hidden="true">
+                                                    <svg><use xlink:href="/assets/icons/socials.svg#socials-flickr" /></svg>
+                                                </span>
+</a>                                    </li>
+                                    <li>
+<a href="https://www.linkedin.com/company/irena" class="c-SocialLinks__icon" rel="noopener" target="_blank" title="Linkedin" >                                                <span class="icon" aria-hidden="true">
+                                                    <svg><use xlink:href="/assets/icons/socials.svg#socials-in" /></svg>
+                                                </span>
+</a>                                    </li>
+                                    <li>
+<a href="/rssfeed" class="c-SocialLinks__icon" rel="noopener" title="RSS" >                                                <span class="icon" aria-hidden="true">
+                                                    <svg><use xlink:href="/assets/icons/socials.svg#socials-rss" /></svg>
+                                                </span>
+</a>                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+            </div>
+        </div>
+        <div class="m-Footer__disclaimer">
+            <small class="m-Footer__copy">© 2011-2025 IRENA - International Renewable Energy Agency. All Rights Reserved. <br><a href="/terms-and-conditions">Terms and conditions</a></small>
+            <small class="m-Footer__footnote">* The designations employed and the presentation of materials herein do not imply the expression of any opinion whatsoever on the part of the International Renewable Energy Agency concerning the legal status of any country, territory, city or area or of its authorities, or concerning the delimitation of its frontiers or boundaries.</small>
+        </div>
+    </div>
+</div>
+    </footer>
+    <aside id="asideOverlayer">
+        
+    </aside>
+
+    <aside class="m-Popup" data-jsmodule="Popup">
+    <div class="m-Popup__inner">
+
+        <button class="icon m-Popup__x" data-popup-close>
+            <svg><use xlink:href="/assets/icons/toolbar.svg#toolbar-close" /></svg>
+        </button>
+
+        <div class="m-Popup__container" data-popup-container=""></div>
+    </div>
+</aside>
+    <!-- Popup #START -->
+    
+    <!-- Popup #END -->
+
+    <script src="/assets/js/app.js?v=62101904"></script>
+
+</body>
+</html>
